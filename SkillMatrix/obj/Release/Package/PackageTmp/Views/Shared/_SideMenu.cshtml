@@ -1,0 +1,44 @@
+﻿@if (Session["MenusList"] != null)
+{
+    System.Data.DataTable dtMenus = (System.Data.DataTable)Session["MenusList"];
+        foreach (System.Data.DataRow dr in dtMenus.Rows)
+        {
+            string menuid = dr["MenuId"].ToString();
+            int cnt = 0;
+            if (dr["ParentMenuId"].ToString() == "")
+            {
+        <li class="nav-item">
+            <a class="nav-link collapsed" href="@dr["Url"].ToString()" data-toggle="collapse" data-target="#@dr["Menu"].ToString()"
+               aria-expanded="true" aria-controls="collapseUtilities">
+                <i class="fas fa-fw fa-wrench"></i>
+                <span> @dr["Menu"].ToString()</span>
+            </a>
+
+            <div id="@dr["Menu"].ToString()" class="collapse" aria-labelledby="headingUtilities"  data-parent="#accordionSidebar">
+                @foreach (System.Data.DataRow dr1 in dtMenus.Rows)
+                {
+                    if (dr1["ParentMenuId"].ToString() == menuid)
+                    {
+                        cnt++;
+                    }
+                }
+                @if (cnt > 0)
+                {
+                    <div class="bg-white py-2 collapse-inner rounded">
+                        <h6 class="collapse-header">@dr["Menu"].ToString():</h6>
+                        @foreach (System.Data.DataRow dr2 in dtMenus.Rows)
+                        {
+                            if (dr2["ParentMenuId"].ToString() == menuid)
+                            {
+                                <a class="collapse-item" href="@dr2["Url"].ToString()">@dr2["Menu"].ToString()</a>
+                            }
+                        }
+                     </div>
+                }
+                </div>
+        </li>
+            }
+
+        }
+}
+

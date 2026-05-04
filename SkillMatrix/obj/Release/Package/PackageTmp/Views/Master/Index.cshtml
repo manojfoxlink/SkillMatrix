@@ -1,0 +1,505 @@
+﻿@model SkillMatrix.Models.MasterViewModel
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+@{
+    Html.RenderPartial("_ErrorMessage");
+}
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+<style>
+    .form-control {
+        display:inline;
+            }
+</style>
+<div class="row">
+   
+
+    <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header alert-primary" id="headingOne">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                    Skill Group Creation/Updation/Deletion
+                </button>
+            </h2>
+
+            <div class="row text-center">
+                <div class="col-5 offset-4">
+                    *Select Type:
+                    <input type="radio" name="r3" id="radioSuccess2" value="CreateSkillGroup">
+                    Create New Skill Group
+                    <input type="radio" name="r3" id="radioSuccess2" value="EditSkillGroup" />
+                    Edit Skill Group
+
+                    <input type="radio" name="r3" id="radioSuccess2" value="DeleteSkillGroup">
+                    Delete Skill Group
+
+
+                </div>
+
+
+
+            </div>
+            @using (Html.BeginForm("SkillGroup", "Master", FormMethod.Post))
+            {
+                <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                    <div class="accordion-body ">
+                        <div class="container-fluid text-center">
+                            <div class="p-4">
+                                <strong>Skill Group Creation</strong>
+                            </div>
+
+                            <div class="small-mb-4">Skill Group Name</div>
+
+
+                            <div class="mb-3">
+
+                                @*<label for="exampleInputEmail1" class="form-label"> Skill Group Name</label>*@
+
+
+
+                                <div id="SkillGroupEdit">
+                                    @Html.DropDownListFor(model => model.SkillGroupId, new SelectList(Model.SkillGroups, "SkillGroupId", "SkillGroupName",0), "--Select--", new { @class = "form-control" ,onchange = "ddlSkillGroupChanged();" })
+                                    @*@Html.DropDownListFor(model => model.SkillGroupId, new SelectList(Model.SkillGroups, "InchargeId", "InchargeName", 0), "--Select Incharge--", new { @class = "form-control select2 select2-hidden-accessible", @style = "width: 100%;" })*@
+
+
+                                </div>
+                                <div id="SkillGroupCreate">
+                                    <input type="text" class="form-control" id="SkillGroupName" name="SkillGroupName" aria-describedby="emailHelp" required>
+
+                                </div>
+                                <div>
+                                    <button type="submit" class="btn btn-primary" id="btnCreate" name="Command" value="Create" >Create</button>
+                                    <button type="submit" class="btn btn-primary" name="Command" id="btnEdit" value="Edit">Edit</button>
+                                    <button type="submit" class="btn btn-primary" name="Command" id="btnDelete" value="Delete">Delete</button>
+                                </div>
+                            </div>
+                            
+                        </div>
+
+                    </div>
+                </div>
+            }
+        </div>
+       
+        <div class="accordion-item">
+            <h2 class="accordion-header alert-primary" id="headingOne">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="true" aria-controls="collapseTwo">
+                    Work Stages Creation/Updation/Deletion
+                </button>
+            </h2>
+            <div class="row text-center">
+                <div class="col-5 offset-4">
+                    *Select Type:
+                    <input type="radio" name="r4" id="radioSuccess2" value="CreateWorkStage">
+                    Create New Work Stage
+                    <input type="radio" name="r4" id="radioSuccess2" value="EditWorkStage" />
+                    Edit Work Stage
+
+                    <input type="radio" name="r4" id="radioSuccess2" value="DeleteWorkStage">
+                    Delete Work Stage
+
+
+                </div>
+
+
+
+            </div>
+            @using (Html.BeginForm("WorkStage", "Master", FormMethod.Post))
+            {
+                <div id="collapseTwo" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                    <div class="accordion-body ">
+                        <div class="container-fluid text-center">
+                            <div class="p-4">
+                                <strong>Work Stage Creation</strong>
+                            </div>
+
+
+                            <div class="small-mb-4">Select Skill Group</div>
+                            <div class="mb-3">
+
+                                @*<label for="exampleInputEmail1" class="form-label">Select Skill Group</label>*@
+
+                                @Html.DropDownListFor(model => model.SkillGroupId, new SelectList(Model.SkillGroups, "SkillGroupId", "SkillGroupName", 0), "--Select--", new { @class = "form-control", onchange = "ddlSkillGroupChanged();" })
+
+                            </div>
+
+                            <div id="SkillWorkStageEdit">
+
+                                @Html.DropDownListFor(model => model.WorkStageId, new SelectList(Model.WorkStages, "WorkStageId", "WorkStageName", 0), "--Select--", new { @class = "form-control", onchange = "ddlSkillNameChanged();" })
+                            </div>
+
+                            <div id="SkillWorkStage">
+                                <input type="text" class="form-control" id="WorkStageName" name="WorkStageName" aria-describedby="emailHelp"  required>
+
+                            </div>
+
+                            <div class="mb-3">
+
+                                @*<label for="exampleInputEmail1" class="form-label">Select Priority</label>*@
+                                @Html.DropDownListFor(model => model.PriorityId, new SelectList(Model.priorities, "PriorityId", "PriorityName", 0), "--Select--", new { @class = "form-control" })
+
+                             
+
+                            </div>
+
+
+                            <div>
+                                <button type="submit" class="btn btn-primary" name="Command" id="btnskillCreate" value="Create">Create</button>
+                                <button type="submit" class="btn btn-primary" name="Command" id="btnskillEdit" value="Edit">Edit</button>
+                                <button type="submit" class="btn btn-primary" name="Command" id="btnskillDelete" value="Delete">Delete</button>
+                            </div>
+
+
+                            @*<button type="submit" class="btn btn-primary">Create</button>*@
+
+
+
+                        </div>
+
+                    </div>
+
+                </div>
+            }
+        </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header alert-primary" id="headingOne">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="true" aria-controls="collapseThree">
+                        Project Model Creation/Updation/Deletion
+                    </button>
+                </h2>
+
+
+                <div class="row text-center">
+                    <div class="col-5 offset-4">
+                        *Select Type:
+                        <input type="radio" name="r5" id="radioSuccess2" value="CreateProjectModel">
+                        Create Project Model
+                        <input type="radio" name="r5" id="radioSuccess2" value="EditProjectModel" />
+                        Edit Project Model
+
+                        <input type="radio" name="r5" id="radioSuccess2" value="DeleteProjectModel">
+                        Delete Project Model
+
+
+
+                    </div>
+                </div>
+                @using (Html.BeginForm("ProjectModel", "Master", FormMethod.Post))
+                    {
+
+                    
+                <div id="collapseThree" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                    <div class="accordion-body ">
+                        <div class="container-fluid text-center">
+                            <div class="p-4">
+                                <strong>Project Model Creation</strong>
+                            </div>
+
+                            <div class="smll-mb-4 ">
+                                Project Model Name
+                            </div>
+
+                            <div class="mb-3">
+
+                                <div id="ProjectModelEdit">
+                                    @Html.DropDownListFor(model => model.ProjectModelId, new SelectList(Model.ProjectModels, "ProjectModelId", "ProjectModelName", 0), "--Select--", new { @class = "form-control", onchange = "ddlProjectModelChanged();" })
+
+
+
+
+                                </div>
+                                <div id="ProjectModelCreate">
+                                    <input type="text" class="form-control" id="ProjectModelName" name="ProjectModelName"aria-describedby="emailHelp" required>
+
+                                </div>
+                                <div>
+                                    <button type="submit" class="btn btn-primary" name="Command" id="btnprojectCreate" value="Create">Create</button>
+                                    <button type="submit" class="btn btn-primary" name="Command" id="btnProjectEdit" value="Edit">Edit</button>
+                                    <button type="submit" class="btn btn-primary" name="Command"id="btnprojectDelete" value="Delete">Delete</button>
+                                </div>
+                            </div>
+
+
+                        </div>
+
+                    </div>
+                </div>
+
+                }
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header alert-primary" id="headingOne">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefour" aria-expanded="true" aria-controls="collapsefour">
+                        Skill Group Work Stage Project Model Mapping& Creation/Updation/Deletion
+                    </button>
+                </h2>
+
+                @*<div class="row text-center">
+            <div class="col-5 offset-4">
+                *Select Type:
+                <input type="radio" name="r3" id="radioSuccess2" value="CreateProjectModelMapping">
+                Create Project Model Mapping
+                <input type="radio" name="r3" id="radioSuccess2" value="EditProjectModelMapping"/>
+                Edit Project Model Mapping
+
+                <input type="radio" name="r3" id="radioSuccess2" value="DeleteProjectModelMapping">
+                Delete Project Model Mapping
+
+
+            </div>
+
+
+
+        </div>*@
+                @using (Html.BeginForm("Mapping", "Master", FormMethod.Post))
+                {
+                    <div id="collapsefour" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                        <div class="accordion-body ">
+                            <div class="container-fluid text-center">
+                                <div class="p-4">
+                                    <strong>Skill & Project Model Mapping </strong>
+                                </div>
+
+
+                                <div class="smll-mb-4 ">
+                                    Select Skill Group
+                                </div>
+
+                                <div class="mb-3">
+
+                                    @*<label for="exampleInputEmail1" class="form-label">Select Skill Group</label>*@
+
+                                    @Html.DropDownListFor(model => model.SkillGroupId, new SelectList(Model.SkillGroups, "SkillGroupId", "SkillGroupName", 0), "--Select--", new { @class = "form-control", onchange = "ddlSkillGroupChanged1();",@Id="SkillGroupId2" })
+
+                                </div>
+
+                                <div class="smll-mb-4 ">
+                                    Select Work Stage
+                                </div>
+
+                                <div class="mb-3">
+
+                                    @*<label for="exampleInputEmail1" class="form-label">Select Work Stage</label>*@
+
+                                    @Html.DropDownListFor(model => model.WorkStageId, new SelectList(Model.WorkStages, "WorkStageId", "WorkStageName", 0), "--Select--", new { @class = "form-control", onchange = "ddlSkillNameChanged();",@Id="WorkStageId2" })
+
+                                </div>
+
+                                <div class="smll-mb-4 ">
+                                    Select Project Model
+                                </div>
+                                <div class="mb-3">
+
+                                    @*<label for="exampleInputEmail1" class="form-label">Select Project Model</label>*@
+
+                                    @Html.DropDownListFor(model => model.ProjectModelId, new SelectList(Model.ProjectModels, "ProjectModelId", "ProjectModelName", 0), "--Select--", new { @class = "form-control", onchange = "ddlProjectModelChanged();" })
+
+
+                                </div>
+
+
+                                <button type="submit" class="btn btn-primary">Create</button>
+
+
+
+                            </div>
+
+                        </div>
+                    </div>
+                }
+                </div>
+
+        </div>
+    </div>
+
+<script>
+    $(document).ready(function () {
+        $("#btnCreate").show();
+        $("#SkillGroupEdit").hide();
+        $("#SkillGroupCreate").show();
+        $("#btnDelete").hide();
+        $("#btnEdit").hide();
+        $("#SkillWorkStageEdit").hide();
+        $("#ProjectModel").hide();
+        $("#btnProjectEdit").hide();
+        $("#ProjectModelEdit").hide();
+        $("#btnprojectDelete").hide();
+
+
+    $('input[name="r3"]').change(function () {
+        debugger;
+        var value = $("input[name='r3']:checked").val();
+        
+        if (value == "EditSkillGroup") {
+            $("#SkillGroupEdit").show();
+            $("#SkillGroupCreate").show();
+            $("#btnEdit").show();
+            $("#btnDelete").hide();
+            $("#btnCreate").hide();
+
+        }
+        else if (value == "CreateSkillGroup") {
+            $("#SkillGroupEdit").hide();
+            $("#SkillGroupCreate").show();
+            $("#btnDelete").hide();
+            $("#btnEdit").hide();
+            $("#btnCreate").show();
+        }
+        else {
+            $("#SkillGroupCreate").hide();
+            $("#SkillGroupEdit").show();
+            $("#btnDelete").show();
+            $("#btnEdit").hide();
+            $("#btnCreate").hide();
+        }
+
+        alert(value);
+    });
+
+        $('input[name="r4"]').change(function () {
+            debugger;
+            var value = $("input[name='r4']:checked").val();
+
+            if (value == "CreateWorkStage") {
+
+                $("#btnskillDelete").hide();
+                $("#btnskillEdit").hide();
+                $("#btnskillCreate").show();
+                $("#SkillWorkStageEdit").hide();
+            }
+            else if (value == "EditWorkStage") {
+                $("#btnskillDelete").hide();
+                $("#btnskillEdit").show();
+                $("#btnskillCreate").hide();
+                $("#SkillWorkStageEdit").show();
+
+            }
+            else {
+                $("#btnskillDelete").show();
+                $("#btnskillEdit").hide();
+                $("#btnskillCreate").hide();
+                $("#SkillWorkStage").hide();
+                $("#SkillWorkStageEdit").show();
+            }
+            alert(value);
+
+        });
+         
+        $('input[name="r5"]').change(function () {
+            debugger;
+            var value = $("input[name='r5']:checked").val();
+
+            if (value == "CreateProjectModel") {
+
+                $("#btnprojectDelete").hide();
+                $("#btnProjectEdit").hide();
+                $("#btnprojectCreate").show();
+                $("#ProjectModelEdit").hide();
+                $("#ProjectModelCreate").show();
+               
+
+            }
+            else if (value == "EditProjectModel") {
+                $("#btnprojectDelete").hide();
+                $("#btnProjectEdit").show();
+                $("#btnprojectCreate").hide();
+                $("#ProjectModelEdit").show();
+
+
+            }
+            else {
+
+                $("#btnprojectDelete").show();
+                $("#btnProjectEdit").hide();
+                $("#btnprojectCreate").hide();
+                $("#ProjectModel").hide();
+                $("#ProjectModelEdit").show();
+                $("#ProjectModelCreate").hide();
+            }
+            alert(value);
+        });
+
+
+    });
+    function ddlSkillGroupChanged() {
+        debugger;
+        var MySkills = $('#SkillGroupId option:selected').text();
+        var MySkillsId = $('#SkillGroupId option:selected').val();
+        $("#SkillGroupName").val(MySkills);
+      
+        if (MySkillsId != '') {
+                $.ajax({
+                    type: "POST",
+                    contentType: "application/json; charset=utf-8",
+                    url: "/Master/SkillsByGroupId",
+                    data: "{'SkillGroupId':'" + MySkillsId + "'}",
+                    success: function (data) {
+                        var $dropdown = $("#WorkStageId");
+                        $dropdown.empty();
+                        $dropdown.eq(0).append($("<option></option>").val("").text("Select WorkStageName"));
+                        $.each(JSON.parse(data), function () {
+                            $dropdown.append($("<option />").val(this.WorkStageId).text(this.WorkStageName));
+                        });
+                    },
+                    error: function () {
+                        alert('Get Locations Error');
+                    }
+
+                })
+            }
+
+        
+      
+    }
+    function ddlSkillGroupChanged1() {
+        debugger;
+        var MySkills = $('#SkillGroupId2 option:selected').text();
+        var MySkillsId = $('#SkillGroupId2 option:selected').val();
+        $("#SkillGroupName").val(MySkills);
+
+        if (MySkillsId != '') {
+            $.ajax({
+                type: "POST",
+                contentType: "application/json; charset=utf-8",
+                url: "/Master/SkillsByGroupId",
+                data: "{'SkillGroupId':'" + MySkillsId + "'}",
+                success: function (data) {
+                    var $dropdown = $("#WorkStageId2");
+                    $dropdown.empty();
+                    $dropdown.eq(0).append($("<option></option>").val("").text("Select WorkStageName"));
+                    $.each(JSON.parse(data), function () {
+                        $dropdown.append($("<option />").val(this.WorkStageId).text(this.WorkStageName));
+                    });
+                },
+                error: function () {
+                    alert('Get Locations Error');
+                }
+
+            })
+        }
+
+
+
+    }
+    function ddlSkillNameChanged() {
+        debugger;
+        var WorkStage = $('#WorkStageId option:selected').text();
+        var WorkStageId = $('#WorkStageId option:selected').val();
+      
+        $("#WorkStageName").val(WorkStage);
+    }
+    function ddlProjectModelChanged() {
+        debugger;
+        var ProjectModel = $('#ProjectModelId option:selected').text();
+        var ProjectModelId = $('#ProjectModelId option:selected').text();
+
+        $("#ProjectModelName").val(ProjectModel);
+    }
+   
+
+</script>

@@ -1,0 +1,95 @@
+﻿@model SkillMatrix.Models.OperatorSkillsViewModel
+@{
+    ViewBag.Title = "LiveLineOperatorDetails";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@using (Html.BeginForm("LiveLineOperatorDetails", "Report", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal", role = "form", onsubmit = "showLoader(this);" }))
+{
+
+    <div class="col-3">
+        <button type="submit" name="Command" value="Search" class="btn btn-primary"><i class="fas fa-search"></i> Search</button>
+    </div>
+    <div class="row p-3">
+        <div class="card-body">
+            <div class="table-responsive-sm">
+                <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
+                    <thead>
+                        <tr>
+
+                            <th>SNo</th>
+                            <th>EmployeeId</th>
+                            <th>Employee</th>
+                            <th>Building</th>
+                            <th>Line</th>
+                            <th>Project</th>
+                            <th>Section</th>
+                            <th>Skill Group</th>
+                            <th>Work Stage</th>
+                            <th>Head Count</th>
+                            <th>InDate & Time</th>
+                            <th>Skills</th>
+
+
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (Model.LiveLine != null && Model.LiveLine.Rows.Count > 0)
+                        {
+                            foreach (System.Data.DataRow binRow in Model.LiveLine.Rows)
+                            {
+                                <tr>
+                                    <td>@binRow["SerialNumber"].ToString()</td>
+                                    <td>@binRow["EmployeeId"].ToString()</td>
+                                    <td>@binRow["EmployeeName"].ToString()</td>
+                                    <td>@binRow["BuildingName"].ToString()</td>
+                                    <td>@binRow["LineName"].ToString()</td>
+                                    <td>@binRow["ProjectModelName"].ToString()</td>
+                                    <td>@binRow["SectionName"].ToString()</td>
+                                    <td>@binRow["SkillGroupName"].ToString()</td>
+                                    <td>@binRow["WorkStageName"].ToString()</td>
+                                    <td>@binRow["HeadCount"].ToString()</td>
+                                    <td>@binRow["InDateTime"].ToString()</td>
+                                    <td>@binRow["Skills"].ToString()</td>
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="12" class="text-center">No data available.</td>
+                            </tr>
+                        }
+                    </tbody>
+
+
+                </table>
+            </div>
+        </div>
+        @if (Model.LiveLine.Rows.Count > 0)
+        {
+
+
+            <div class="row padding">
+
+
+                <div class="col-lg-2 col-md-2 col-sm-2 col-xs-0">
+
+                </div>
+                <div class="col-lg-2 col-md-2 col-sm-2 col-xs-3">
+                    <label>Export Format File :</label>
+                </div>
+                <div class="col-lg-2 col-md-2 col-sm-2 col-xs-4">
+                    @Html.DropDownListFor(model => model.ExportType, new SelectList(Model.ExportTypes, Model.ExportType), new { @class = "form-control select2 select2-hidden-accessible", target = "_blank", @style = "width: 100%;" })
+                </div>
+                <div class="col-lg-2 col-md-2 col-sm-2 col-xs-4">
+                    <button type="submit" name="Command" id="btnExport" value="Export" class="btn btn-primary btn-flat">Export File</button>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-4 col-xs-1">
+
+                </div>
+            </div>
+
+        }
+    </div>
+}

@@ -1,0 +1,45 @@
+D:\MyProject\SkillMatrix\DAL\bin\Debug\DAL.dll
+D:\MyProject\SkillMatrix\DAL\bin\Debug\DAL.pdb
+D:\MyProject\SkillMatrix\DAL\bin\Debug\DOB.dll
+D:\MyProject\SkillMatrix\DAL\bin\Debug\DOB.pdb
+D:\MyProject\SkillMatrix\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\MyProject\SkillMatrix\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\MyProject\SkillMatrix\DAL\obj\Debug\DAL.csproj.Up2Date
+D:\MyProject\SkillMatrix\DAL\obj\Debug\DAL.dll
+D:\MyProject\SkillMatrix\DAL\obj\Debug\DAL.pdb
+D:\SkillMatrix\DAL\bin\Debug\DAL.dll
+D:\SkillMatrix\DAL\bin\Debug\DAL.pdb
+D:\SkillMatrix\DAL\bin\Debug\DOB.dll
+D:\SkillMatrix\DAL\bin\Debug\DOB.pdb
+D:\SkillMatrix\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\SkillMatrix\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\SkillMatrix\DAL\obj\Debug\DAL.csproj.Up2Date
+D:\SkillMatrix\DAL\obj\Debug\DAL.dll
+D:\SkillMatrix\DAL\obj\Debug\DAL.pdb
+E:\SkillMatrix\DAL\bin\Debug\DAL.dll
+E:\SkillMatrix\DAL\bin\Debug\DAL.pdb
+E:\SkillMatrix\DAL\bin\Debug\DOB.dll
+E:\SkillMatrix\DAL\bin\Debug\DOB.pdb
+E:\SkillMatrix\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+E:\SkillMatrix\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+E:\SkillMatrix\DAL\obj\Debug\DAL.csproj.Up2Date
+E:\SkillMatrix\DAL\obj\Debug\DAL.dll
+E:\SkillMatrix\DAL\obj\Debug\DAL.pdb
+E:\MyProject\SkillMatrix\DAL\bin\Debug\DAL.dll
+E:\MyProject\SkillMatrix\DAL\bin\Debug\DAL.pdb
+E:\MyProject\SkillMatrix\DAL\bin\Debug\DOB.dll
+E:\MyProject\SkillMatrix\DAL\bin\Debug\DOB.pdb
+E:\MyProject\SkillMatrix\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+E:\MyProject\SkillMatrix\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+E:\MyProject\SkillMatrix\DAL\obj\Debug\DAL.csproj.Up2Date
+E:\MyProject\SkillMatrix\DAL\obj\Debug\DAL.dll
+E:\MyProject\SkillMatrix\DAL\obj\Debug\DAL.pdb
+D:\Old Data\SkillMatrix\DAL\bin\Debug\DAL.dll
+D:\Old Data\SkillMatrix\DAL\bin\Debug\DAL.pdb
+D:\Old Data\SkillMatrix\DAL\bin\Debug\DOB.dll
+D:\Old Data\SkillMatrix\DAL\bin\Debug\DOB.pdb
+D:\Old Data\SkillMatrix\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\Old Data\SkillMatrix\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\Old Data\SkillMatrix\DAL\obj\Debug\DAL.csproj.Up2Date
+D:\Old Data\SkillMatrix\DAL\obj\Debug\DAL.dll
+D:\Old Data\SkillMatrix\DAL\obj\Debug\DAL.pdb

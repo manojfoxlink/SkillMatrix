@@ -1,0 +1,75 @@
+D:\MyProject\SkillMatrix\DBL\bin\Debug\DBL.dll
+D:\MyProject\SkillMatrix\DBL\bin\Debug\DBL.pdb
+D:\MyProject\SkillMatrix\DBL\bin\Debug\DAL.dll
+D:\MyProject\SkillMatrix\DBL\bin\Debug\DOB.dll
+D:\MyProject\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.WebForms.DLL
+D:\MyProject\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\MyProject\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\MyProject\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\MyProject\SkillMatrix\DBL\bin\Debug\DAL.pdb
+D:\MyProject\SkillMatrix\DBL\bin\Debug\DOB.pdb
+D:\MyProject\SkillMatrix\DBL\obj\Debug\DBL.csproj.AssemblyReference.cache
+D:\MyProject\SkillMatrix\DBL\obj\Debug\DBL.csproj.CoreCompileInputs.cache
+D:\MyProject\SkillMatrix\DBL\obj\Debug\DBL.csproj.Up2Date
+D:\MyProject\SkillMatrix\DBL\obj\Debug\DBL.dll
+D:\MyProject\SkillMatrix\DBL\obj\Debug\DBL.pdb
+D:\SkillMatrix\DBL\bin\Debug\DBL.dll
+D:\SkillMatrix\DBL\bin\Debug\DBL.pdb
+D:\SkillMatrix\DBL\bin\Debug\DAL.dll
+D:\SkillMatrix\DBL\bin\Debug\DOB.dll
+D:\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.WebForms.DLL
+D:\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\SkillMatrix\DBL\bin\Debug\DAL.pdb
+D:\SkillMatrix\DBL\bin\Debug\DOB.pdb
+D:\SkillMatrix\DBL\obj\Debug\DBL.csproj.AssemblyReference.cache
+D:\SkillMatrix\DBL\obj\Debug\DBL.csproj.CoreCompileInputs.cache
+D:\SkillMatrix\DBL\obj\Debug\DBL.csproj.Up2Date
+D:\SkillMatrix\DBL\obj\Debug\DBL.dll
+D:\SkillMatrix\DBL\obj\Debug\DBL.pdb
+E:\SkillMatrix\DBL\bin\Debug\DBL.dll
+E:\SkillMatrix\DBL\bin\Debug\DBL.pdb
+E:\SkillMatrix\DBL\bin\Debug\DAL.dll
+E:\SkillMatrix\DBL\bin\Debug\DOB.dll
+E:\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.WebForms.DLL
+E:\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\SkillMatrix\DBL\bin\Debug\DAL.pdb
+E:\SkillMatrix\DBL\bin\Debug\DOB.pdb
+E:\SkillMatrix\DBL\obj\Debug\DBL.csproj.AssemblyReference.cache
+E:\SkillMatrix\DBL\obj\Debug\DBL.csproj.CoreCompileInputs.cache
+E:\SkillMatrix\DBL\obj\Debug\DBL.csproj.Up2Date
+E:\SkillMatrix\DBL\obj\Debug\DBL.dll
+E:\SkillMatrix\DBL\obj\Debug\DBL.pdb
+E:\MyProject\SkillMatrix\DBL\bin\Debug\DBL.dll
+E:\MyProject\SkillMatrix\DBL\bin\Debug\DBL.pdb
+E:\MyProject\SkillMatrix\DBL\bin\Debug\DAL.dll
+E:\MyProject\SkillMatrix\DBL\bin\Debug\DOB.dll
+E:\MyProject\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.WebForms.DLL
+E:\MyProject\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\MyProject\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\MyProject\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\MyProject\SkillMatrix\DBL\bin\Debug\DAL.pdb
+E:\MyProject\SkillMatrix\DBL\bin\Debug\DOB.pdb
+E:\MyProject\SkillMatrix\DBL\obj\Debug\DBL.csproj.AssemblyReference.cache
+E:\MyProject\SkillMatrix\DBL\obj\Debug\DBL.csproj.CoreCompileInputs.cache
+E:\MyProject\SkillMatrix\DBL\obj\Debug\DBL.csproj.Up2Date
+E:\MyProject\SkillMatrix\DBL\obj\Debug\DBL.dll
+E:\MyProject\SkillMatrix\DBL\obj\Debug\DBL.pdb
+D:\Old Data\SkillMatrix\DBL\bin\Debug\DBL.dll
+D:\Old Data\SkillMatrix\DBL\bin\Debug\DBL.pdb
+D:\Old Data\SkillMatrix\DBL\bin\Debug\DAL.dll
+D:\Old Data\SkillMatrix\DBL\bin\Debug\DOB.dll
+D:\Old Data\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.WebForms.DLL
+D:\Old Data\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\Old Data\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\Old Data\SkillMatrix\DBL\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\Old Data\SkillMatrix\DBL\bin\Debug\DAL.pdb
+D:\Old Data\SkillMatrix\DBL\bin\Debug\DOB.pdb
+D:\Old Data\SkillMatrix\DBL\obj\Debug\DBL.csproj.AssemblyReference.cache
+D:\Old Data\SkillMatrix\DBL\obj\Debug\DBL.csproj.CoreCompileInputs.cache
+D:\Old Data\SkillMatrix\DBL\obj\Debug\DBL.csproj.Up2Date
+D:\Old Data\SkillMatrix\DBL\obj\Debug\DBL.dll
+D:\Old Data\SkillMatrix\DBL\obj\Debug\DBL.pdb

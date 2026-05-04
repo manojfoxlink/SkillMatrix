@@ -1,0 +1,620 @@
+D:\MyProject\SkillMatrix\SkillMatrix\bin\SkillMatrix.dll.config
+D:\MyProject\SkillMatrix\SkillMatrix\bin\SkillMatrix.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\SkillMatrix.pdb
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\csc.exe
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\csc.exe.config
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\csc.rsp
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\csi.exe
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\csi.exe.config
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\csi.rsp
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.Managed.Core.targets
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.AppContext.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Collections.Immutable.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Console.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Globalization.Calendars.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.IO.Compression.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.IO.FileSystem.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Net.Http.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Net.Sockets.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Reflection.Metadata.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.ValueTuple.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Xml.XmlDocument.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Xml.XPath.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\vbc.exe
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\vbc.exe.config
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\vbc.rsp
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\VBCSCompiler.exe
+D:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\VBCSCompiler.exe.config
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Antlr3.Runtime.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\DBL.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\DOB.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.Web.Infrastructure.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Newtonsoft.Json.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.Helpers.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.Mvc.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.Optimization.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.Razor.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.Deployment.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.Razor.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\WebGrease.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\DAL.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\DBL.pdb
+D:\MyProject\SkillMatrix\SkillMatrix\bin\DOB.pdb
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.Helpers.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.Mvc.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.Optimization.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.Razor.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.Deployment.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.Razor.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Newtonsoft.Json.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Antlr3.Runtime.pdb
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\DAL.pdb
+D:\MyProject\SkillMatrix\SkillMatrix\obj\Release\SkillMatrix.csproj.AssemblyReference.cache
+D:\MyProject\SkillMatrix\SkillMatrix\obj\Release\SkillMatrix.csproj.CoreCompileInputs.cache
+D:\MyProject\SkillMatrix\SkillMatrix\obj\Release\SkillMat.265B969F.Up2Date
+D:\MyProject\SkillMatrix\SkillMatrix\obj\Release\SkillMatrix.dll
+D:\MyProject\SkillMatrix\SkillMatrix\obj\Release\SkillMatrix.pdb
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.Data.SqlClient.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.Identity.Client.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Azure.Core.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Azure.Identity.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Threading.Tasks.Extensions.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Protocols.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Tokens.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.ValueTuple.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Logging.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Buffers.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Diagnostics.DiagnosticSource.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Abstractions.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Security.Principal.Windows.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.ClientModel.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Configuration.ConfigurationManager.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.IO.FileSystem.AccessControl.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Memory.Data.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Memory.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Numerics.Vectors.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Security.AccessControl.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Security.Cryptography.ProtectedData.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Security.Permissions.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Text.Encodings.Web.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Text.Json.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Azure.Core.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Azure.Identity.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.Data.SqlClient.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.Identity.Client.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.Identity.Client.Extensions.Msal.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Abstractions.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Logging.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Protocols.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Tokens.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Buffers.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.ClientModel.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Configuration.ConfigurationManager.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Diagnostics.DiagnosticSource.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.IO.FileSystem.AccessControl.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Memory.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Memory.Data.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Numerics.Vectors.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Security.AccessControl.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Security.Cryptography.ProtectedData.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Security.Permissions.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Security.Principal.Windows.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Text.Encodings.Web.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Text.Json.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.Threading.Tasks.Extensions.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\System.ValueTuple.xml
+D:\MyProject\SkillMatrix\SkillMatrix\bin\de\Microsoft.Data.SqlClient.resources.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\es\Microsoft.Data.SqlClient.resources.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\fr\Microsoft.Data.SqlClient.resources.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\it\Microsoft.Data.SqlClient.resources.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\ja\Microsoft.Data.SqlClient.resources.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\ko\Microsoft.Data.SqlClient.resources.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\ru\Microsoft.Data.SqlClient.resources.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\MyProject\SkillMatrix\SkillMatrix\bin\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\SkillMatrix\SkillMatrix\bin\SkillMatrix.dll.config
+D:\SkillMatrix\SkillMatrix\bin\SkillMatrix.dll
+D:\SkillMatrix\SkillMatrix\bin\SkillMatrix.pdb
+D:\SkillMatrix\SkillMatrix\bin\roslyn\csc.exe
+D:\SkillMatrix\SkillMatrix\bin\roslyn\csc.exe.config
+D:\SkillMatrix\SkillMatrix\bin\roslyn\csc.rsp
+D:\SkillMatrix\SkillMatrix\bin\roslyn\csi.exe
+D:\SkillMatrix\SkillMatrix\bin\roslyn\csi.exe.config
+D:\SkillMatrix\SkillMatrix\bin\roslyn\csi.rsp
+D:\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.Managed.Core.targets
+D:\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.AppContext.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Collections.Immutable.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Console.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Globalization.Calendars.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.IO.Compression.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.IO.FileSystem.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Net.Http.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Net.Sockets.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Reflection.Metadata.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.ValueTuple.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Xml.XmlDocument.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Xml.XPath.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\SkillMatrix\SkillMatrix\bin\roslyn\vbc.exe
+D:\SkillMatrix\SkillMatrix\bin\roslyn\vbc.exe.config
+D:\SkillMatrix\SkillMatrix\bin\roslyn\vbc.rsp
+D:\SkillMatrix\SkillMatrix\bin\roslyn\VBCSCompiler.exe
+D:\SkillMatrix\SkillMatrix\bin\roslyn\VBCSCompiler.exe.config
+D:\SkillMatrix\SkillMatrix\bin\Antlr3.Runtime.dll
+D:\SkillMatrix\SkillMatrix\bin\Azure.Core.dll
+D:\SkillMatrix\SkillMatrix\bin\Azure.Identity.dll
+D:\SkillMatrix\SkillMatrix\bin\DBL.dll
+D:\SkillMatrix\SkillMatrix\bin\DOB.dll
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.Data.SqlClient.dll
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.Identity.Client.dll
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Abstractions.dll
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Logging.dll
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Protocols.dll
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Tokens.dll
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.Web.Infrastructure.dll
+D:\SkillMatrix\SkillMatrix\bin\Newtonsoft.Json.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Buffers.dll
+D:\SkillMatrix\SkillMatrix\bin\System.ClientModel.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Configuration.ConfigurationManager.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Diagnostics.DiagnosticSource.dll
+D:\SkillMatrix\SkillMatrix\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\SkillMatrix\SkillMatrix\bin\System.IO.FileSystem.AccessControl.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Memory.Data.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Memory.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Numerics.Vectors.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Security.AccessControl.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Security.Cryptography.ProtectedData.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Security.Permissions.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Security.Principal.Windows.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Text.Encodings.Web.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Text.Json.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Threading.Tasks.Extensions.dll
+D:\SkillMatrix\SkillMatrix\bin\System.ValueTuple.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Web.Helpers.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Web.Mvc.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Web.Optimization.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Web.Razor.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.Deployment.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.dll
+D:\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.Razor.dll
+D:\SkillMatrix\SkillMatrix\bin\WebGrease.dll
+D:\SkillMatrix\SkillMatrix\bin\DAL.dll
+D:\SkillMatrix\SkillMatrix\bin\DBL.pdb
+D:\SkillMatrix\SkillMatrix\bin\DOB.pdb
+D:\SkillMatrix\SkillMatrix\bin\Azure.Core.xml
+D:\SkillMatrix\SkillMatrix\bin\Azure.Identity.xml
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.Data.SqlClient.xml
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.Identity.Client.xml
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.Identity.Client.Extensions.Msal.xml
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Abstractions.xml
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Logging.xml
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Protocols.xml
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Tokens.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Buffers.xml
+D:\SkillMatrix\SkillMatrix\bin\System.ClientModel.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Configuration.ConfigurationManager.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Diagnostics.DiagnosticSource.xml
+D:\SkillMatrix\SkillMatrix\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\SkillMatrix\SkillMatrix\bin\System.IO.FileSystem.AccessControl.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Memory.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Memory.Data.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Numerics.Vectors.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Security.AccessControl.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Security.Cryptography.ProtectedData.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Security.Permissions.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Security.Principal.Windows.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Text.Encodings.Web.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Text.Json.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Threading.Tasks.Extensions.xml
+D:\SkillMatrix\SkillMatrix\bin\System.ValueTuple.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Web.Helpers.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Web.Mvc.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Web.Optimization.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Web.Razor.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.Deployment.xml
+D:\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.Razor.xml
+D:\SkillMatrix\SkillMatrix\bin\Newtonsoft.Json.xml
+D:\SkillMatrix\SkillMatrix\bin\Antlr3.Runtime.pdb
+D:\SkillMatrix\SkillMatrix\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\SkillMatrix\SkillMatrix\bin\DAL.pdb
+D:\SkillMatrix\SkillMatrix\bin\de\Microsoft.Data.SqlClient.resources.dll
+D:\SkillMatrix\SkillMatrix\bin\es\Microsoft.Data.SqlClient.resources.dll
+D:\SkillMatrix\SkillMatrix\bin\fr\Microsoft.Data.SqlClient.resources.dll
+D:\SkillMatrix\SkillMatrix\bin\it\Microsoft.Data.SqlClient.resources.dll
+D:\SkillMatrix\SkillMatrix\bin\ja\Microsoft.Data.SqlClient.resources.dll
+D:\SkillMatrix\SkillMatrix\bin\ko\Microsoft.Data.SqlClient.resources.dll
+D:\SkillMatrix\SkillMatrix\bin\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\SkillMatrix\SkillMatrix\bin\ru\Microsoft.Data.SqlClient.resources.dll
+D:\SkillMatrix\SkillMatrix\bin\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\SkillMatrix\SkillMatrix\bin\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\SkillMatrix\SkillMatrix\obj\Release\SkillMatrix.csproj.AssemblyReference.cache
+D:\SkillMatrix\SkillMatrix\obj\Release\SkillMatrix.csproj.CoreCompileInputs.cache
+D:\SkillMatrix\SkillMatrix\obj\Release\SkillMat.265B969F.Up2Date
+D:\SkillMatrix\SkillMatrix\obj\Release\SkillMatrix.dll
+D:\SkillMatrix\SkillMatrix\obj\Release\SkillMatrix.pdb
+E:\MyProject\SkillMatrix\SkillMatrix\bin\SkillMatrix.dll.config
+E:\MyProject\SkillMatrix\SkillMatrix\bin\SkillMatrix.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\SkillMatrix.pdb
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\csc.exe
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\csc.exe.config
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\csc.rsp
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\csi.exe
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\csi.exe.config
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\csi.rsp
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.Managed.Core.targets
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.Win32.Primitives.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.AppContext.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Collections.Immutable.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Console.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Globalization.Calendars.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.IO.Compression.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.IO.Compression.ZipFile.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.IO.FileSystem.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Net.Http.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Net.Sockets.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Reflection.Metadata.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.ValueTuple.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Xml.XmlDocument.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Xml.XPath.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\vbc.exe
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\vbc.exe.config
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\vbc.rsp
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\VBCSCompiler.exe
+E:\MyProject\SkillMatrix\SkillMatrix\bin\roslyn\VBCSCompiler.exe.config
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Antlr3.Runtime.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Azure.Core.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Azure.Identity.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\DBL.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\DOB.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.Bcl.AsyncInterfaces.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.Data.SqlClient.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.Identity.Client.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Abstractions.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Logging.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Protocols.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Tokens.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.Web.Infrastructure.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Newtonsoft.Json.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Buffers.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.ClientModel.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Configuration.ConfigurationManager.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Diagnostics.DiagnosticSource.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.IdentityModel.Tokens.Jwt.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.IO.FileSystem.AccessControl.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Memory.Data.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Memory.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Numerics.Vectors.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Runtime.CompilerServices.Unsafe.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Security.AccessControl.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Security.Cryptography.ProtectedData.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Security.Permissions.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Security.Principal.Windows.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Text.Encodings.Web.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Text.Json.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Threading.Tasks.Extensions.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.ValueTuple.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.Helpers.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.Mvc.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.Optimization.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.Razor.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.Deployment.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.Razor.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\WebGrease.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\DAL.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\DBL.pdb
+E:\MyProject\SkillMatrix\SkillMatrix\bin\DOB.pdb
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Azure.Core.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Azure.Identity.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.Bcl.AsyncInterfaces.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.Data.SqlClient.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.Identity.Client.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.Identity.Client.Extensions.Msal.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Abstractions.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Logging.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Protocols.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Tokens.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Buffers.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.ClientModel.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Configuration.ConfigurationManager.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Diagnostics.DiagnosticSource.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.IdentityModel.Tokens.Jwt.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.IO.FileSystem.AccessControl.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Memory.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Memory.Data.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Numerics.Vectors.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Runtime.CompilerServices.Unsafe.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Security.AccessControl.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Security.Cryptography.ProtectedData.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Security.Permissions.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Security.Principal.Windows.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Text.Encodings.Web.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Text.Json.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Threading.Tasks.Extensions.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.ValueTuple.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.Helpers.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.Mvc.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.Optimization.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.Razor.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.Deployment.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.Razor.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Newtonsoft.Json.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Antlr3.Runtime.pdb
+E:\MyProject\SkillMatrix\SkillMatrix\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\MyProject\SkillMatrix\SkillMatrix\bin\DAL.pdb
+E:\MyProject\SkillMatrix\SkillMatrix\bin\de\Microsoft.Data.SqlClient.resources.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\es\Microsoft.Data.SqlClient.resources.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\fr\Microsoft.Data.SqlClient.resources.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\it\Microsoft.Data.SqlClient.resources.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\ja\Microsoft.Data.SqlClient.resources.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\ko\Microsoft.Data.SqlClient.resources.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\ru\Microsoft.Data.SqlClient.resources.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\MyProject\SkillMatrix\SkillMatrix\bin\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\MyProject\SkillMatrix\SkillMatrix\obj\Release\SkillMatrix.csproj.AssemblyReference.cache
+E:\MyProject\SkillMatrix\SkillMatrix\obj\Release\SkillMatrix.csproj.CoreCompileInputs.cache
+E:\MyProject\SkillMatrix\SkillMatrix\obj\Release\SkillMat.265B969F.Up2Date
+E:\MyProject\SkillMatrix\SkillMatrix\obj\Release\SkillMatrix.dll
+E:\MyProject\SkillMatrix\SkillMatrix\obj\Release\SkillMatrix.pdb
+D:\Old Data\SkillMatrix\SkillMatrix\bin\SkillMatrix.dll.config
+D:\Old Data\SkillMatrix\SkillMatrix\bin\SkillMatrix.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\SkillMatrix.pdb
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\csc.exe
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\csc.exe.config
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\csc.rsp
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\csi.exe
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\csi.exe.config
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\csi.rsp
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.AppContext.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Collections.Immutable.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Console.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Globalization.Calendars.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.IO.Compression.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.IO.FileSystem.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Net.Http.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Net.Sockets.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Reflection.Metadata.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.ValueTuple.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Xml.XPath.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\vbc.exe
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\vbc.exe.config
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\vbc.rsp
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\VBCSCompiler.exe
+D:\Old Data\SkillMatrix\SkillMatrix\bin\roslyn\VBCSCompiler.exe.config
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Antlr3.Runtime.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Azure.Core.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Azure.Identity.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\DBL.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\DOB.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.Data.SqlClient.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.Identity.Client.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Abstractions.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Logging.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Protocols.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Tokens.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.Web.Infrastructure.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Newtonsoft.Json.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Buffers.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.ClientModel.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Configuration.ConfigurationManager.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Diagnostics.DiagnosticSource.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.IO.FileSystem.AccessControl.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Memory.Data.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Memory.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Numerics.Vectors.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Security.AccessControl.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Security.Cryptography.ProtectedData.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Security.Permissions.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Security.Principal.Windows.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Text.Encodings.Web.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Text.Json.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Threading.Tasks.Extensions.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.ValueTuple.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Web.Helpers.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Web.Mvc.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Web.Optimization.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Web.Razor.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.Deployment.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.Razor.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\WebGrease.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\DAL.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\DBL.pdb
+D:\Old Data\SkillMatrix\SkillMatrix\bin\DOB.pdb
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Azure.Core.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Azure.Identity.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.Data.SqlClient.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.Identity.Client.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.Identity.Client.Extensions.Msal.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Abstractions.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Logging.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Protocols.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.IdentityModel.Tokens.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Buffers.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.ClientModel.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Configuration.ConfigurationManager.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Diagnostics.DiagnosticSource.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.IO.FileSystem.AccessControl.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Memory.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Memory.Data.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Numerics.Vectors.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Security.AccessControl.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Security.Cryptography.ProtectedData.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Security.Permissions.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Security.Principal.Windows.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Text.Encodings.Web.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Text.Json.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Threading.Tasks.Extensions.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.ValueTuple.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Web.Helpers.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Web.Mvc.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Web.Optimization.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Web.Razor.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.Deployment.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\System.Web.WebPages.Razor.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Newtonsoft.Json.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Antlr3.Runtime.pdb
+D:\Old Data\SkillMatrix\SkillMatrix\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Old Data\SkillMatrix\SkillMatrix\bin\DAL.pdb
+D:\Old Data\SkillMatrix\SkillMatrix\bin\de\Microsoft.Data.SqlClient.resources.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\es\Microsoft.Data.SqlClient.resources.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\it\Microsoft.Data.SqlClient.resources.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Old Data\SkillMatrix\SkillMatrix\bin\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Old Data\SkillMatrix\SkillMatrix\obj\Release\SkillMatrix.csproj.AssemblyReference.cache
+D:\Old Data\SkillMatrix\SkillMatrix\obj\Release\SkillMatrix.csproj.CoreCompileInputs.cache
+D:\Old Data\SkillMatrix\SkillMatrix\obj\Release\SkillMat.265B969F.Up2Date
+D:\Old Data\SkillMatrix\SkillMatrix\obj\Release\SkillMatrix.dll
+D:\Old Data\SkillMatrix\SkillMatrix\obj\Release\SkillMatrix.pdb

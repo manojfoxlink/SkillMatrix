@@ -1,0 +1,190 @@
+﻿@model SkillMatrix.Models.MultiSkillModelView
+@{
+    ViewBag.Title = "MultiSkill";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+@Html.Partial("_ErrorMessage")
+@using (Html.BeginForm("MultiSkill", "Master", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal", role = "form", onsubmit = "showLoader(this);" }))
+{
+    @Html.AntiForgeryToken()
+    @Html.ValidationSummary(false)
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card card-warning">
+                    <div class="card-header">
+                        <h3 class="card-title">Multi Skill Entry</h3>
+                    </div>
+
+                    <div class="card-body">
+                        @*<form>*@
+                        <div class="row">
+                            <div class="col-sm-6">
+                                <div class="form-group">
+                                    <label>Employee Id</label>
+                                    @Html.TextBoxFor(model => model.EmpNumber, "", new { @class = "form-control", @required = "true", placeholder = "Enter ..." })
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="form-group">
+                                    <label>Date Of Training</label>
+                                    @Html.TextBoxFor(model => model.DateofJoining, "", new { @type="Date", @class = "form-control", @required = "true", placeholder = "Enter ..." })
+                                </div>
+                            </div>
+                            
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label>Skill Group</label>
+
+                                    @Html.DropDownListFor(model => model.SkillGroupId, new SelectList(Model.SkillGroups, "SkillGroupId", "SkillGroupName", 0), "--Select SkillGroup--", new { @class = "form-control select2bs4", onchange = "ddlWorkStageBySkillGroup()", required = "required" })
+                                    @*@Html.ValidationMessageFor(model => model.Line, "", new { @class = "text-danger" })*@
+                                </div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label>Work Stage</label>
+
+                                    @Html.DropDownListFor(model => model.WorkStageId, new SelectList(Model.WorkStages, "WorkStageId", "WorkStageName", 0), "--Select WorkStage--", new { @class = "form-control select2bs4", required = "required" })
+                                    @*@Html.ValidationMessageFor(model => model.Line, "", new { @class = "text-danger" })*@
+                                </div>
+                            </div>
+
+                            
+
+
+
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label>Project Module</label>
+
+                                    @Html.DropDownListFor(model => model.ProjectModelId, new SelectList(Model.ProjectModels, "ProjectModelId", "ProjectModelName", 0), "--Select ProjectModel--", new { @class = "form-control select2bs4", required = "required" })
+                                    @*@Html.ValidationMessageFor(model => model.Line, "", new { @class = "text-danger" })*@
+                                </div>
+                            </div>
+
+                            <div class="col-sm-6">
+
+                                <div class="form-group">
+                                    <label>Cycle Time</label>
+                                    @Html.TextBoxFor(model => model.CycleTime, "", new { @class = "form-control", @required = "true", placeholder = "Enter ..." })
+                                </div>
+
+                            </div>
+
+                            
+
+
+
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-6">
+
+                                <div class="form-group">
+                                    <label>Sop Process</label>
+                                    @Html.TextBoxFor(model => model.SopProcess, "", new { @class = "form-control", @required = "true", placeholder = "Enter ..." })
+
+                                    @*@Html.ValidationMessageFor(model => model.Shift, "", new { @class = "text-danger" })*@
+                                </div>
+                            </div>
+
+                            <div class="col-sm-6">
+
+                                <div class="form-group">
+                                    <label>Work Quality</label>
+                                    @Html.TextBoxFor(model => model.WorkQuality, "", new { @class = "form-control", @required = "true", placeholder = "Enter ..." })
+                                </div>
+
+                            </div>
+
+                            
+
+                        </div>
+
+                        <div class="row">
+
+                            <div class="col-sm-6">
+                                <div class="form-group">
+                                    <label>Skills</label>
+                                    @Html.TextBoxFor(model => model.StarValue, "", new { @class = "form-control", @required = "true", placeholder = "Enter ..." })
+                                    @*@Html.ValidationMessageFor(model => model.Model, "", new { @class = "text-danger" })*@
+                                </div>
+                            </div>
+
+
+                            <div class="col-sm-6">
+                                <div class="form-group">
+                                    <label>Primary Stage</label>
+                                    @Html.TextBoxFor(model => model.PrimaryStage, "", new { @class = "form-control", @required = "true", placeholder = "Enter ..." })
+                                    @*@Html.ValidationMessageFor(model => model.WeekOff, "", new { @class = "text-danger" })*@
+                                </div>
+                            </div>
+
+                            
+
+
+
+                            @*</form>*@
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-6">
+                                <div class="form-group">
+                                    <label>Score Evualation</label>
+                                    @Html.TextBoxFor(model => model.ScoreEvualation, "", new { @class = "form-control", @required = "true", placeholder = "Enter ..." })
+                                    @*@Html.ValidationMessageFor(model => model.WeekOff, "", new { @class = "text-danger" })*@
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="row">
+                                <div class="col-12">
+                                    <a href="#" class="btn btn-secondary">Cancel</a>
+                                    <input type="submit" value="Create" class="btn btn-success float-right">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+}
+<script>
+    function ddlWorkStageBySkillGroup() {
+        var SkillGroupId = $('#SkillGroupId').val();
+        if (SkillGroupId != '') {
+            $.ajax({
+                type: "POST",
+                contentType: "application/json; charset=utf-8",
+                url: "/Master/GetWorkStagebySkillGroup",
+                data: "{'SkillGroupId':'" + SkillGroupId + "'}",
+                success: function (data) {
+                    var $dropdown = $("#WorkStageId");
+                    $dropdown.empty();
+                    $dropdown.eq(0).append($("<option></option>").val("").text("--Select Work Stage--"));
+                    $.each(JSON.parse(data), function () {
+                        $dropdown.append($("<option />").val(this.WorkStageId).text(this.WorkStageName));
+                    });
+                },
+                error: function () {
+                    alert('Get Locations Error');
+                }
+
+            })
+        }
+
+    }
+</script>

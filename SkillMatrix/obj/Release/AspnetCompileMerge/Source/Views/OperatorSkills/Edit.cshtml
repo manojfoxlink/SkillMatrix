@@ -1,0 +1,186 @@
+﻿@model SkillMatrix.Models.EmployeeViewModel
+@{
+    ViewBag.Title = "Edit";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<script src="~/AdminStyle/vendor/chart.js/Chart.min.js"></script>
+@Html.Partial("_ErrorMessage")
+@using (Html.BeginForm("UpdateOperatorSkills", "OperatorSkills", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal", role = "form", onsubmit = "showLoader(this);" }))
+{
+    //  @Html.AntiForgeryToken()
+    @Html.ValidationSummary(false)
+    @Html.HiddenFor(model => model.Id)
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card-card-wearing">
+                    <div class="card-header">
+
+
+                    </div>
+
+                    <div class="card-body">
+                        <div class="row">
+
+
+                            <div class="col-sm-3">
+
+                                <div class="form-group">
+                                    @*<label>EmployeeId</label>*@
+                                    <h6 class="m-0 font-weight-bold text-primary"> EmployeeId</h6>
+                                    
+
+                                    @Html.TextBoxFor(model => model.EmployeeId, new { placeholder = "Enter ...", @class = "form-control" })
+                                    @Html.ValidationMessageFor(model => model.EmployeeId, "", new { @class = "text-danger" })
+                                </div>
+                            </div>
+                            <div class="col-sm-3">
+
+                                <div class="form-group">
+                                    @*<label>EmployeeName</label>*@
+                                    <h6 class="m-0 font-weight-bold text-primary"> EmployeeName</h6>
+
+                                    @Html.TextBoxFor(model => model.EmployeeName, new { placeholder = "Enter ...", @class = "form-control" })
+                                    @Html.ValidationMessageFor(model => model.EmployeeName, "", new { @class = "text-danger" })
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-3">
+
+                                    <div class="form-group">
+                                        @*<label>Date Of Joining:</label>*@
+                                        <h6 class="m-0 font-weight-bold text-primary">Date Of Joining:</h6>
+                                        <div class="input-group date" id="datePicker1" data-target-input="nearest">
+
+                                            @Html.TextBoxFor(model => model.DateofJoining, new { placeholder = "Enter ...", @class = "form-control datetimepicker-input", id = "datePicker", @value = Model.DateofJoining })
+                                            @Html.ValidationMessageFor(model => model.DateofJoining, "", new { @class = "text-danger" })
+                                            @*<input class="datepicker" data-date-format="mm/dd/yyyy">*@
+                                            <div class="input-group-append" data-target="#datePicker1" data-toggle="datetimepicker">
+                                                <div class="input-group-text"><i class="fa fa-calendar"></i></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                <div class="col-md-3">
+                                    <div class="form-group">
+                                        @*<lable>Line</lable>*@
+                                        <h6 class="m-0 font-weight-bold text-primary">Line</h6>
+
+                                        @Html.DropDownListFor(model => model.Line, new SelectList(Model.Lines, "LineId", "LineName", 0), "--Select LineName--", new { @class = "form-control select2bs4", @value = Model.Line })
+                                        @*@Html.ValidationMessageFor(model => model.Lines, "", new { @class = "text-danger" })*@
+
+                                    </div>
+
+
+                                </div>
+
+                            </div>
+                            <div class="row">
+
+                                <div class="col-sm-3">
+                                    <div class="form-group">
+                                        @*<label>Shift</label>*@
+                                        <h6 class="m-0 font-weight-bold text-primary">Shift</h6>
+                                        @Html.DropDownListFor(model => model.Shift, new SelectList(Model.Shifts, "ShiftId", "ShiftName", 0), "--Select ShiftName--", new { @class = "form-control select2bs4" })
+
+                                    </div>
+                                </div>
+                                <div class="col-sm-3">
+
+                                    <div class="form-group">
+                                        @*<label>Model</label>*@
+                                        <h6 class="m-0 font-weight-bold text-primary">Model</h6>
+
+
+                                        @Html.DropDownListFor(model => model.Model, new SelectList(Model.Models, "ModelId", "ModelName", 0), "--Select ModelName--", new { @class = "form-control select2bs4" })
+                                        @*@Html.ValidationMessageFor(model => model.Models, "", new { @class = "text-danger" })*@
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="row">
+
+                                <div class="col-sm-3">
+                                    <div class="form-group">
+                                        @*<label>Project</label>*@
+                                        <h6 class="m-0 font-weight-bold text-primary">Project</h6>
+                                        @Html.DropDownListFor(model => model.Project, new SelectList(Model.Projects, "ProjecId", "ProjectName", 0), "--Select ProjetName--", new { @class = "form-control select2bs4" })
+
+                                    </div>
+                                </div>
+                                <div class="col-sm-3">
+
+                                    <div class="form-group">
+                                        @*<label>Building</label>*@
+                                        <h6 class="m-0 font-weight-bold text-primary">Building</h6>
+                                        @Html.DropDownListFor(model => model.Building, new SelectList(Model.Buildings, "BuildingId", "BuildingName", 0), "--Select BuildingName--", new { @class = "form-control select2bs4" })
+                                        @*@Html.ValidationMessageFor(model => model.Buildings, "", new { @class = "text-danger" })*@
+                                    </div>
+                                </div>
+                                <div class="col-sm-3">
+
+                                    <div class="form-group">
+                                        @*<label>Week Off</label>*@
+                                        <h6 class="m-0 font-weight-bold text-primary">Week Off</h6>
+                                        @Html.DropDownListFor(model => model.WeekOff, new SelectList(Model.WeekOffs, "WeekOffId", "WeekOffName", 0), "--Select WeekOffName--", new { @class = "form-control select2bs4" })
+                                        @*@Html.ValidationMessageFor(model => model.WeekOffs, "", new { @class = "text-danger" })*@
+                                    </div>
+                                </div>
+
+
+                            </div>
+                            <div class="row">
+                                <div class="col-10">
+                                    <a href="@Url.Action("EmployeeSearch")" class="btn btn-secondary">Back</a>
+                                    <input type="submit" value="Update" class="btn btn-success float-right">
+
+                                </div>
+
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+}
+
+
+
+@*<link href="//maxcdn.bootstrapcdn.com/bootstrap/3.3.0/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-css">
+    <script src="//maxcdn.bootstrapcdn.com/bootstrap/3.3.0/js/bootstrap.min.js"></script>
+    <script src="//code.jquery.com/jquery-1.11.1.min.js"></script>*@
+<!------ Include the above in your HEAD tag ---------->
+
+
+        <!-- Include Bootstrap Datepicker -->
+        <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.3.0/css/datepicker.min.css" />
+            <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.3.0/css/datepicker3.min.css" />
+
+            <script src="//cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.3.0/js/bootstrap-datepicker.min.js"></script>
+
+
+    
+
+        <script>
+            $(document).ready(function () {
+                $('#datePicker')
+                    .datepicker({
+                        format: 'mm/dd/yyyy'
+                    })
+
+
+            });
+        </script>
+  

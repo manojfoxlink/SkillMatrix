@@ -1,0 +1,156 @@
+﻿@model SkillMatrix.Models.RegisterModel
+@{
+    ViewBag.Title = "Register";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+@using (Html.BeginForm("Register", "Home", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal", role = "form", onsubmit = "showLoader(this);" }))
+
+{
+
+    @Html.AntiForgeryToken()
+    @Html.ValidationSummary(true)
+    {
+        Html.RenderPartial("_ErrorMessage");
+    }
+
+    @*<link href="~/AdminStyle/css/sb-admin-2.min.css" rel="stylesheet">*@
+
+   
+
+        <div class="container-fluid">
+
+            <div class="card o-hidden border-0 shadow-lg my-5">
+                <div class="card-body p-0">
+                    <!-- Nested Row within Card Body -->
+                  
+                        @*<div class="col-lg-5 d-none d-lg-block bg-register-image"></div>*@
+                    <div class="col-lg-7">
+                        <div class="p-5">
+                            <div class="text-center">
+                                <h3 class="card-title">Register</h3>
+                            </div>
+                            <div class="card-body">
+
+                                <div class="form-group">
+                                    @*<label for="exampleInputEmail1">User ID</label>*@
+
+                                    @Html.TextBoxFor(model => model.UserId, new { placeholder = "User ID", @class = "form-control" })
+
+                                    @Html.ValidationMessageFor(model => model.UserId, "", new { @class = "text-danger" })
+                                </div>
+                                <div class="form-group">
+                                    @*<label for="exampleInputPassword1">Full Name</label>*@
+                                    @Html.TextBoxFor(model => model.UserName, new { placeholder = "Full Name", @class = "form-control" })
+                                    @Html.ValidationMessageFor(model => model.UserName, "", new { @class = "text-danger" })
+                                </div>
+
+                                <div class="form-group">
+                                    @*<label for="exampleInputPassword1">Designation</label>*@
+                                    @Html.TextBoxFor(model => model.Designation, new { placeholder = "Designation", @class = "form-control" })
+                                    @Html.ValidationMessageFor(model => model.Designation, "", new { @class = "text-danger" })
+                                </div>
+                                <div class="form-group">
+                                    @*<label for="exampleInputPassword1">Password</label>*@
+                                    @Html.PasswordFor(model => model.Password, new { placeholder = "Password", @class = "form-control" })
+                                    @Html.ValidationMessageFor(model => model.Password, "", new { @class = "text-danger" })
+                                </div>
+
+                                <div class="form-group">
+                                    @*<label for="exampleInputPassword1">Confirm Password</label>*@
+                                    @Html.PasswordFor(model => model.ConfirmPassword, new { placeholder = "Confirm Password", @class = "form-control" })
+                                    @Html.ValidationMessageFor(model => model.ConfirmPassword, "", new { @class = "text-danger" })
+                                </div>
+
+
+                                                @*<div class="form-group has-feedback">
+                                    <div class="col-sm-6 mb-3 mb-sm-0">
+                                        <input type="text" class="form-control form-control-user" id="exampleFirstName"
+                                               placeholder="User Id">
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <input type="text" class="form-control form-control-user" id="exampleLastName"
+                                               placeholder="Full Name">
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" class="form-control form-control-user" id="exampleInputEmail"
+                                           placeholder="Designation">
+                                </div>
+                                <div class="form-group row">
+                                    <div class="col-sm-6 mb-3 mb-sm-0">
+                                        <input type="password" class="form-control form-control-user"
+                                               id="exampleInputPassword" placeholder="Password">
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <input type="password" class="form-control form-control-user"
+                                               id="exampleRepeatPassword" placeholder="Confirm Password">
+                                    </div>*@
+
+                            </div>
+
+                            <div class="form-group clearfix">
+                                <div class="icheck-success d-inline">
+                                    @*<input type="radio" name="r3" checked="" id="radioSuccess1">*@
+                                    @Html.RadioButtonFor(m => m.RoleName, "Admin", new { @id = "radioSuccess1" })
+
+                                    <label for="radioSuccess1">
+                                        Admin
+                                    </label>
+
+                                </div>
+                                <div class="icheck-success d-inline">
+                                    @*<input type="radio" name="r3" id="radioSuccess2">*@
+                                    @Html.RadioButtonFor(m => m.RoleName, "User", new { @id = "radioSuccess2" })
+                                    <label for="radioSuccess2">
+                                        User
+                                    </label>
+                                </div>
+                                @*@Html.ValidationMessageFor(model => model.RoleName, "", new { @class = "text-danger" })*@
+                            </div>
+
+                            <div class="form-group">
+                                <label for="exampleInputFile">File input</label>
+                                <div class="input-group">
+                                    <div class="custom-file">
+                                        <input type="file" name="file" class="custom-file-input" id="exampleInputFile">
+                                        <label class="custom-file-label" for="exampleInputFile"></label>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                        </div>
+                        <div class="card-footer">
+                            <button type="submit" class="btn btn-primary">Register</button>
+                        </div>
+
+                                    @*<div class="text-center">
+                        <a class="small" href="forgot-password.html">Forgot Password?</a>
+                    </div>
+                    <div class="text-center">
+                        <a class="small" href="login.html">Already have an account? Login!</a>
+                    </div>*@
+                    </div>
+                           
+                    </div>
+                </div>
+            </div>
+
+     
+
+        <!-- Bootstrap core JavaScript-->
+        <script src="vendor/jquery/jquery.min.js"></script>
+        <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+        <!-- Core plugin JavaScript-->
+        <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
+
+        <!-- Custom scripts for all pages-->
+        <script src="js/sb-admin-2.min.js"></script>
+
+   
+
+}
+

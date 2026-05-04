@@ -1,0 +1,534 @@
+﻿@model SkillMatrix.Models.OperatorSkillsViewModel
+@{
+    ViewBag.Title = "SearchForEmployee";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+@{
+    Html.RenderPartial("_ErrorMessage");
+}
+
+
+<div class="row">
+    <di0v class="card-header">
+        <h3 class="card-title">Operator Skills Entry Form</h3>
+
+    </di0v>
+    <div class="box-body">
+        @using (Html.BeginForm("SearchForEmployee", "OperatorSkills", FormMethod.Post, new { enctype = "multipart/form-data", role = "form", onsubmit = "showLoader(this);" }))
+        {
+
+            <div class="row">
+
+                <div class="col-md-3">
+                    <div class="form-group">
+                        <div class="input-group">
+                            <input type="text" class="form-control bg-light border-1 small" placeholder="Search for..." aria-label="Search" aria-describedby="basic-addon2" name="EmployeeId">
+                            <div class="input-group-append">
+                                <button class="btn btn-primary pl-3" type="submit">
+                                    <i class="fas fa-search fa-sm">Search</i>
+                                </button>
+                                <button class="btn btn-primary pl-5" type="button" data-toggle="modal" data-target="#skillModal">
+                                    <i class="fas fa-search fa-sm"> ViewDetails</i>
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+    <div class="box-body">
+
+
+        <div class="row">
+            <div class="col-md-3 bg-gradient-light ">
+
+                <div class="row">
+                    @if ( @Model.dtemployee.Rows.Count>0)
+                    {
+                        <img class="rounded-circle" src="@Model.dtemployee.Rows[0]["FilePath"].ToString()" />
+                    }
+                    else
+                    {
+
+                        <img class="rounded-circle" src="~/AdminStyle/img/EmployeeSkills.jpg" />
+                    }
+                </div>
+
+                <div class="row text-center">
+                    <div class="col-12 ">
+                        @if (Model.dtemployee.Rows.Count > 0)
+                        {
+                            @Model.dtemployee.Rows[0]["EmployeeName"].ToString()
+                        }
+                    </div>
+                    <div class="col-12">
+
+
+                        @if (Model.dtemployee.Rows.Count > 0)
+                        {
+                            @Model.dtemployee.Rows[0]["EmployeeId"].ToString()
+                        }
+
+
+                    </div>
+
+                </div>
+
+                <div class="row border-5">
+                    <div class="row">
+
+                        <div class="col-md-6">
+                            DOJ
+
+                        </div>
+                        <div class="col-md-6 text-lg-right">
+
+                            @if (Model.dtemployee.Rows.Count > 0)
+                            {
+                                @Model.dtemployee.Rows[0]["DateofJoining"].ToString()
+                            }
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row border-5">
+                    <div class="row">
+
+                        <div class="col-md-6">
+                            Building
+
+
+                        </div>
+                        <div class="col-md-6 text-lg-right">
+
+
+
+                            @if (Model.dtemployee.Rows.Count > 0)
+                            {
+                                @Model.dtemployee.Rows[0]["BuildingName"].ToString()
+                            }
+                        </div>
+                    </div>
+                </div>
+                <div class="row border-5">
+                    <div class="row">
+
+                        <div class="col-md-6">
+                            Project
+                        </div>
+                        <div class="col-md-6 text-lg-right">
+
+                            @if (Model.dtemployee.Rows.Count > 0)
+                            {
+                                @Model.dtemployee.Rows[0]["ProjectName"].ToString()
+                            }
+                        </div>
+                    </div>
+                </div>
+                <div class="row border-5">
+                    <div class="row">
+
+                        <div class="col-md-6">
+                            Model
+                        </div>
+                        <div class="col-md-6 text-lg-right">
+
+                            @if (Model.dtemployee.Rows.Count > 0)
+                            {
+                                @Model.dtemployee.Rows[0]["ProjectModelName"].ToString()
+                            }
+                        </div>
+                    </div>
+                </div>
+                <div class="row border-5">
+                    <div class="row">
+
+                        <div class="col-md-6">
+                            Line
+                        </div>
+                        <div class="col-md-6 text-lg-right">
+
+                            @if (Model.dtemployee.Rows.Count > 0)
+                            {
+                                @Model.dtemployee.Rows[0]["LineName"].ToString()
+                            }
+                        </div>
+                    </div>
+                </div>
+                <div class="row border-5">
+                    <div class="row">
+
+                        <div class="col-md-6">
+                            Shift
+                        </div>
+                        <div class="col-md-6 text-lg-right">
+
+
+                            @if (Model.dtemployee.Rows.Count > 0)
+                            {
+                                @Model.dtemployee.Rows[0]["ShiftName"].ToString()
+                            }
+                        </div>
+                    </div>
+                </div>
+                <div class="row border-5">
+                    <div class="row">
+
+                        <div class="col-md-6">
+                            WeekOff
+                        </div>
+                        <div class="col-md-6 text-lg-right">
+
+                            @if (Model.dtemployee.Rows.Count > 0)
+                            {
+                                @Model.dtemployee.Rows[0]["WeekoffName"].ToString()
+                            }
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-3 offset-4">
+                        @*<button class=" fas fa-edit btn-primary " value="">
+                                Edit
+                            </button>*@
+                        @if (Model.dtemployee.Rows.Count > 0)
+                        {
+                            @Html.ActionLink("Edit", "Edit", new { id = Convert.ToInt32(@Model.dtemployee.Rows[0]["Id"].ToString()) }, new { @class = "fa fa-edit(alias)" })
+                        }
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="col-md-9 bg-gradient-light">
+                @using (Html.BeginForm("OperatorSkillDetails", "OperatorSkills", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal", role = "form", onsubmit = "showLoader(this);" }))
+                {
+                    @Html.HiddenFor(model => model.EmployeeId)
+                    <div class="row">
+
+                        <div class="col-2">
+                            <div>
+                                Project 
+                            </div>
+                            @Html.DropDownListFor(model => model.ProjectModels[0].ProjectModelId, new SelectList(Model.ProjectModels, "ProjectModelId", "ProjectModelName", 0), "--Select--", new { @class = "form-control", onchange = "ddlProjectModelChanged();" })
+
+                        </div>
+                        <div class="col-2">
+                            <div>
+                                Model
+                            </div>
+
+                            @Html.DropDownListFor(model => model.SkillGroups[0].SkillGroupId, new SelectList(Model.SkillGroups, "SkillGroupId", "SkillGroupName", 0), "--Select--", new { @class = "form-control", onchange = "ddlSkillGroupChanged();", @Id = "SkillGroupId2" })
+                        </div>
+                        <div class="col-2">
+                            <div>
+                                Station
+                            </div>
+
+                            @Html.DropDownListFor(model => model.WorkStages[0].WorkStageId, new SelectList(Model.WorkStages, "WorkStageId", "WorkStageName", 0), "--Select--", new { @class = "form-control", onchange = "ddlSkillNameChanged();", @Id = "WorkStageId2" })
+                        </div>
+                        <div class="col-2">
+
+                            <div>
+                                Trainer
+
+                                @Html.TextBoxFor(model => model.Trainer, new { @class = "form-control" })
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="row p-4">
+                        <div class="col-2">
+
+                            <div>
+                                Cycle Time
+
+                                @Html.TextBoxFor(model => model.Output, new { @class = "form-control" })
+                            </div>
+
+                        </div>
+
+                        <div class="col-2">
+
+                            <div>
+                                Sop Process
+
+                                @Html.TextBoxFor(model => model.Fails, new { @class = "form-control" })
+                            </div>
+
+                        </div>
+                        <div class="col-2">
+
+                            <div>
+                                Work Quality
+
+                                @Html.TextBoxFor(model => model.Failure, new { @class = "form-control" })
+                            </div>
+
+                        </div>
+
+                        <div class="col-2">
+                            <div>
+                                Skill
+                            </div>
+
+
+                            @Html.DropDownListFor(model => model.Skills[0].SkillId, new SelectList(Model.Skills, "SkillId", "Skills", 0), "--Select--", new { @class = "form-control" })
+                        </div>
+
+                        <div class="col-2">
+
+                            <div>
+                                DOT
+                                @*@Html.TextBoxFor(x => x.DateofJoining, new { @class = "form-control input-sm", placeholder = "Enter Date....!", autocomplete = "off", required = "required", id = "datepicker" })*@
+                                @Html.TextBoxFor(model => model.DateOfTraining, new { @class = "form-control", @required = "true", id = "datePicker" })
+                            </div>
+
+                        </div>
+
+                        <div class="col-2">
+                            <div>
+                                Result
+                            </div>
+
+                            @Html.DropDownListFor(model => model.Hours[0].HourId, new SelectList(Model.Hours, "HourId", "Hours", 0), "--Select--", new { @class = "form-control", @required = "true" })
+                        </div>
+                    </div>
+
+                    <div class="row text-center">
+                        <div class="col-3 offset-9">
+                            <button type="submit" class=" fas btn-primary" value="">
+                                Save
+                            </button>
+                        </div>
+
+                    </div>
+                }
+                @*<div class="card shadow mb-4">
+                    <div class="card-header py-3">
+                        <h6 class="m-0 font-weight-bold text-primary">DataTables Example</h6>
+                    </div>
+                    <div class="card-body">
+                        <div class="table-responsive">
+                            <div id="dataTable_wrapper" class="dataTables_wrapper dt-bootstrap4">
+
+                                <div class="col-sm-12">
+                                    <table class="table table-bordered dataTable" id="dataTable" width="100%" cellspacing="0" role="grid" aria-describedby="dataTable_info" style="width: 100%;">
+                                        <thead>
+                                            <tr role="row">
+                                                <th class="sorting sorting_asc" tabindex="0" aria-controls="dataTable" rowspan="1" colspan="1" aria-sort="ascending" aria-label="Output: activate to sort column descending" style="width: 400px;">Output</th>
+                                                <th class="sorting" tabindex="0" aria-controls="dataTable" rowspan="1" colspan="1" aria-label="Position: activate to sort column ascending" style="width: 588px;">Fail</th>
+                                                <th class="sorting" tabindex="0" aria-controls="dataTable" rowspan="1" colspan="1" aria-label="Office: activate to sort column ascending" style="width: 299px;">Failure</th>
+                                                <th class="sorting" tabindex="0" aria-controls="dataTable" rowspan="1" colspan="1" aria-label="Age: activate to sort column ascending" style="width: 160px;">Skill</th>
+                                                <th class="sorting" tabindex="0" aria-controls="dataTable" rowspan="1" colspan="1" aria-label="Start date: activate to sort column ascending" style="width: 285px;">DOT</th>
+                                                <th class="sorting" tabindex="0" aria-controls="dataTable" rowspan="1" colspan="1" aria-label="Salary: activate to sort column ascending" style="width: 260px;">Hours</th>
+                                                <th class="sorting" tabindex="0" aria-controls="dataTable" rowspan="1" colspan="1" aria-label="Salary: activate to sort column ascending" style="width: 260px;">Status</th>
+
+                                            </tr>
+
+
+                                        </thead>
+
+                                        <tbody>
+
+                                            @foreach (System.Data.DataRow dr in Model.dtskills.Rows)
+                                            {
+                                                <tr class="odd">
+
+                                                    <td>@dr[0].ToString()</td>
+                                                    <td>@dr[1].ToString()</td>
+                                                    <td>@dr[2].ToString()</td>
+                                                    <td>@dr[3].ToString()</td>
+                                                    <td>@dr[4].ToString()</td>
+                                                    <td>@dr[5].ToString()</td>
+                                                    <td>Complete</td>
+
+                                                </tr>
+                                            }
+
+                                        </tbody>
+                                        <tfoot>
+                                            <tr>
+                                                <th rowspan="1" colspan="1">Output</th>
+                                                <th rowspan="1" colspan="1">Fails</th>
+                                                <th rowspan="1" colspan="1">Failure</th>
+                                                <th rowspan="1" colspan="1">Skill</th>
+                                                <th rowspan="1" colspan="1">DOT</th>
+                                                <th rowspan="1" colspan="1">Hours</th>
+                                                <th rowspan="1" colspan="1">Status</th>
+                                            </tr>
+
+                                        </tfoot>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>*@
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+@*<a class="dropdown-item" href="#" data-toggle="modal" data-target="#skillModal">
+        <i class="fas fa-sign-out-alt fa-sm fa-fw mr-2 text-gray-400"></i>
+        Logout
+    </a>*@
+
+<div class="modal fade" id="skillModal" tabindex="-1" aria-labelledby="exampleModalLabel1" style="display: none;" aria-hidden="true">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel1">Operatots Skills Work Stage Wise</h5>
+                <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">×</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-3 text-center">
+
+                        <div class="mr-7">
+                            <img class="img-profile rounded-circle" src="/AdminStyle/img/letter-s-on-apple-logo-vb6bbfo71u37lii6.jpg" alt="..." style="height:5rem;width:5rem">
+                            <div class="status-indicator">Name</div>
+                            <div class="status-indicator">IdNo</div>
+                        </div>
+                    </div>
+
+                    <div class="col-9">
+
+                        <table class="table table-bordered dataTable" colspan="10" cellspacing="3" cellpadding="3" border="1">
+                            <tr>
+                                <th>DOJ</th>
+                                <th>Building</th>
+                                <th>Project</th>
+                                <th>Model</th>
+                                <th>Line</th>
+                                <th>WeekOff</th>
+
+                            </tr>
+                            @foreach (System.Data.DataRow dr in Model.dtemployee.Rows)
+                            {
+
+                                <tr class="odd">
+
+                                    <td>@dr["DateofJoining"].ToString()</td>
+                                    <td>@dr["BuildingName"].ToString()</td>
+                                    <td>@dr["ProjectName"].ToString()</td>
+                                    <td>@dr["ProjectModelName"].ToString()</td>
+                                    <td>@dr["LineName"].ToString()</td>
+                                    <td>@dr["WeekOffName"].ToString()</td>
+
+                                    <td>
+
+                                        @Html.ActionLink("Edit", "Edit", new { id = Convert.ToInt32(dr["Id"].ToString()) }, new { @class = "fa fa-edit(alias)" })
+
+                                    </td>
+
+                                </tr>
+
+
+                            }
+                            <tr>
+                            </tr>
+                        </table>
+                    </div>
+
+                </div>
+
+                <div class="row">
+
+                    <table class="table table-bordered dataTable" colspan="10" cellspacing="3" cellpadding="3" border="1">
+                        <tr>
+
+                            <th>SkillGroups</th>
+                            <th>totalstages</th>
+                            <th>CompletedStages</th>
+
+
+                        </tr>
+                        @foreach (System.Data.DataRow dr in Model.dtoperatorskills.Rows)
+                        {
+                            <tr class="odd">
+
+                                <td>@dr["SkillGroupName"].ToString()</td>
+                                <td>@dr["totalstages"].ToString()</td>
+                                <td>@dr["CompletedStages"].ToString()</td>
+
+
+                            </tr>
+
+                        }
+
+                    </table>
+                </div>
+
+            </div>
+            @*<div class="modal-footer">
+                    <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancel</button>
+                    <a class="btn btn-primary" href="login.html">Logout</a>
+                </div>*@
+        </div>
+    </div>
+</div>
+<script>
+    function ddlSkillGroupChanged() {
+        debugger;
+        var MySkills = $('#SkillGroupId2 option:selected').text();
+        var MySkillsId = $('#SkillGroupId2 option:selected').val();
+        $("#SkillGroupName").val(MySkills);
+
+        if (MySkillsId != '') {
+            $.ajax({
+                type: "POST",
+                contentType: "application/json; charset=utf-8",
+                url: "/Master/SkillsByGroupId",
+                data: "{'SkillGroupId':'" + MySkillsId + "'}",
+                success: function (data) {
+                    var $dropdown = $("#WorkStageId2");
+                    $dropdown.empty();
+                    $dropdown.eq(0).append($("<option></option>").val("").text("Select WorkStage"));
+                    $.each(JSON.parse(data), function () {
+                        $dropdown.append($("<option/> ").val(this.WorkStageId).text(this.WorkStageName));
+                    });
+                },
+                error: function () {
+                    alert('Get Locations Error');
+                }
+
+            })
+        }
+    }
+</script>
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.3.0/css/datepicker.min.css" />
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.3.0/css/datepicker3.min.css" />
+
+<script src="//cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.3.0/js/bootstrap-datepicker.min.js"></script>
+
+<script>
+    $(document).ready(function () {
+        $('#datePicker')
+            .datepicker({
+                format: 'mm/dd/yyyy'
+            })
+
+
+    });
+</script>

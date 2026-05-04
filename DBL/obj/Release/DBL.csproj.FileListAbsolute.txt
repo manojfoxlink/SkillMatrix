@@ -1,0 +1,60 @@
+D:\MyProject\SkillMatrix\DBL\bin\Release\DBL.dll
+D:\MyProject\SkillMatrix\DBL\bin\Release\DBL.pdb
+D:\MyProject\SkillMatrix\DBL\bin\Release\DAL.dll
+D:\MyProject\SkillMatrix\DBL\bin\Release\DOB.dll
+D:\MyProject\SkillMatrix\DBL\bin\Release\Microsoft.ReportViewer.WebForms.DLL
+D:\MyProject\SkillMatrix\DBL\bin\Release\Microsoft.ReportViewer.Common.dll
+D:\MyProject\SkillMatrix\DBL\bin\Release\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\MyProject\SkillMatrix\DBL\bin\Release\Microsoft.ReportViewer.DataVisualization.dll
+D:\MyProject\SkillMatrix\DBL\bin\Release\DAL.pdb
+D:\MyProject\SkillMatrix\DBL\bin\Release\DOB.pdb
+D:\MyProject\SkillMatrix\DBL\obj\Release\DBL.csproj.AssemblyReference.cache
+D:\MyProject\SkillMatrix\DBL\obj\Release\DBL.csproj.CoreCompileInputs.cache
+D:\MyProject\SkillMatrix\DBL\obj\Release\DBL.csproj.Up2Date
+D:\MyProject\SkillMatrix\DBL\obj\Release\DBL.dll
+D:\MyProject\SkillMatrix\DBL\obj\Release\DBL.pdb
+D:\SkillMatrix\DBL\bin\Release\DBL.dll
+D:\SkillMatrix\DBL\bin\Release\DBL.pdb
+D:\SkillMatrix\DBL\bin\Release\DAL.dll
+D:\SkillMatrix\DBL\bin\Release\DOB.dll
+D:\SkillMatrix\DBL\bin\Release\Microsoft.ReportViewer.WebForms.DLL
+D:\SkillMatrix\DBL\bin\Release\Microsoft.ReportViewer.Common.dll
+D:\SkillMatrix\DBL\bin\Release\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\SkillMatrix\DBL\bin\Release\Microsoft.ReportViewer.DataVisualization.dll
+D:\SkillMatrix\DBL\bin\Release\DAL.pdb
+D:\SkillMatrix\DBL\bin\Release\DOB.pdb
+D:\SkillMatrix\DBL\obj\Release\DBL.csproj.AssemblyReference.cache
+D:\SkillMatrix\DBL\obj\Release\DBL.csproj.CoreCompileInputs.cache
+D:\SkillMatrix\DBL\obj\Release\DBL.csproj.Up2Date
+D:\SkillMatrix\DBL\obj\Release\DBL.dll
+D:\SkillMatrix\DBL\obj\Release\DBL.pdb
+E:\MyProject\SkillMatrix\DBL\bin\Release\DBL.dll
+E:\MyProject\SkillMatrix\DBL\bin\Release\DBL.pdb
+E:\MyProject\SkillMatrix\DBL\bin\Release\DAL.dll
+E:\MyProject\SkillMatrix\DBL\bin\Release\DOB.dll
+E:\MyProject\SkillMatrix\DBL\bin\Release\Microsoft.ReportViewer.WebForms.DLL
+E:\MyProject\SkillMatrix\DBL\bin\Release\Microsoft.ReportViewer.Common.dll
+E:\MyProject\SkillMatrix\DBL\bin\Release\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\MyProject\SkillMatrix\DBL\bin\Release\Microsoft.ReportViewer.DataVisualization.dll
+E:\MyProject\SkillMatrix\DBL\bin\Release\DAL.pdb
+E:\MyProject\SkillMatrix\DBL\bin\Release\DOB.pdb
+E:\MyProject\SkillMatrix\DBL\obj\Release\DBL.csproj.AssemblyReference.cache
+E:\MyProject\SkillMatrix\DBL\obj\Release\DBL.csproj.CoreCompileInputs.cache
+E:\MyProject\SkillMatrix\DBL\obj\Release\DBL.csproj.Up2Date
+E:\MyProject\SkillMatrix\DBL\obj\Release\DBL.dll
+E:\MyProject\SkillMatrix\DBL\obj\Release\DBL.pdb
+D:\Old Data\SkillMatrix\DBL\bin\Release\DBL.dll
+D:\Old Data\SkillMatrix\DBL\bin\Release\DBL.pdb
+D:\Old Data\SkillMatrix\DBL\bin\Release\DAL.dll
+D:\Old Data\SkillMatrix\DBL\bin\Release\DOB.dll
+D:\Old Data\SkillMatrix\DBL\bin\Release\Microsoft.ReportViewer.WebForms.DLL
+D:\Old Data\SkillMatrix\DBL\bin\Release\Microsoft.ReportViewer.Common.dll
+D:\Old Data\SkillMatrix\DBL\bin\Release\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\Old Data\SkillMatrix\DBL\bin\Release\Microsoft.ReportViewer.DataVisualization.dll
+D:\Old Data\SkillMatrix\DBL\bin\Release\DAL.pdb
+D:\Old Data\SkillMatrix\DBL\bin\Release\DOB.pdb
+D:\Old Data\SkillMatrix\DBL\obj\Release\DBL.csproj.AssemblyReference.cache
+D:\Old Data\SkillMatrix\DBL\obj\Release\DBL.csproj.CoreCompileInputs.cache
+D:\Old Data\SkillMatrix\DBL\obj\Release\DBL.csproj.Up2Date
+D:\Old Data\SkillMatrix\DBL\obj\Release\DBL.dll
+D:\Old Data\SkillMatrix\DBL\obj\Release\DBL.pdb

@@ -1,0 +1,36 @@
+D:\MyProject\SkillMatrix\DAL\bin\Release\DAL.dll
+D:\MyProject\SkillMatrix\DAL\bin\Release\DAL.pdb
+D:\MyProject\SkillMatrix\DAL\bin\Release\DOB.dll
+D:\MyProject\SkillMatrix\DAL\bin\Release\DOB.pdb
+D:\MyProject\SkillMatrix\DAL\obj\Release\DAL.csproj.AssemblyReference.cache
+D:\MyProject\SkillMatrix\DAL\obj\Release\DAL.csproj.CoreCompileInputs.cache
+D:\MyProject\SkillMatrix\DAL\obj\Release\DAL.csproj.Up2Date
+D:\MyProject\SkillMatrix\DAL\obj\Release\DAL.dll
+D:\MyProject\SkillMatrix\DAL\obj\Release\DAL.pdb
+D:\SkillMatrix\DAL\bin\Release\DAL.dll
+D:\SkillMatrix\DAL\bin\Release\DAL.pdb
+D:\SkillMatrix\DAL\bin\Release\DOB.dll
+D:\SkillMatrix\DAL\bin\Release\DOB.pdb
+D:\SkillMatrix\DAL\obj\Release\DAL.csproj.AssemblyReference.cache
+D:\SkillMatrix\DAL\obj\Release\DAL.csproj.CoreCompileInputs.cache
+D:\SkillMatrix\DAL\obj\Release\DAL.csproj.Up2Date
+D:\SkillMatrix\DAL\obj\Release\DAL.dll
+D:\SkillMatrix\DAL\obj\Release\DAL.pdb
+E:\MyProject\SkillMatrix\DAL\bin\Release\DAL.dll
+E:\MyProject\SkillMatrix\DAL\bin\Release\DAL.pdb
+E:\MyProject\SkillMatrix\DAL\bin\Release\DOB.dll
+E:\MyProject\SkillMatrix\DAL\bin\Release\DOB.pdb
+E:\MyProject\SkillMatrix\DAL\obj\Release\DAL.csproj.AssemblyReference.cache
+E:\MyProject\SkillMatrix\DAL\obj\Release\DAL.csproj.CoreCompileInputs.cache
+E:\MyProject\SkillMatrix\DAL\obj\Release\DAL.csproj.Up2Date
+E:\MyProject\SkillMatrix\DAL\obj\Release\DAL.dll
+E:\MyProject\SkillMatrix\DAL\obj\Release\DAL.pdb
+D:\Old Data\SkillMatrix\DAL\bin\Release\DAL.dll
+D:\Old Data\SkillMatrix\DAL\bin\Release\DAL.pdb
+D:\Old Data\SkillMatrix\DAL\bin\Release\DOB.dll
+D:\Old Data\SkillMatrix\DAL\bin\Release\DOB.pdb
+D:\Old Data\SkillMatrix\DAL\obj\Release\DAL.csproj.AssemblyReference.cache
+D:\Old Data\SkillMatrix\DAL\obj\Release\DAL.csproj.CoreCompileInputs.cache
+D:\Old Data\SkillMatrix\DAL\obj\Release\DAL.csproj.Up2Date
+D:\Old Data\SkillMatrix\DAL\obj\Release\DAL.dll
+D:\Old Data\SkillMatrix\DAL\obj\Release\DAL.pdb

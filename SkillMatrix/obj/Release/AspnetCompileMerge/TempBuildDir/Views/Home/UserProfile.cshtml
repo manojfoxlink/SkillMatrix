@@ -1,0 +1,118 @@
+﻿
+
+@model SkillMatrix.Models.RegisterModel
+
+@{
+    ViewBag.Title = "UserProfile";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@{
+    Html.RenderPartial("_ErrorMessage");
+}
+@using (Html.BeginForm("UserProfile", "Home", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal", role = "form", onsubmit = "showLoader(this);" }))
+{
+    @Html.AntiForgeryToken()
+    @Html.ValidationSummary(true)
+
+
+
+<div class="row">
+
+    <!-- Content Column -->
+    <div class="col-lg-6 mb-4">
+
+        <!-- Project Card Example -->
+        <div class="card shadow mb-4">
+            <div class="card-header py-3">
+                <h6 class="m-0 font-weight-bold text-primary">User Profile</h6>
+            </div>
+            <div class="card-body">
+                @*<h4 class="small font-weight-bold">Server Migration <span class="float-right">20%</span></h4>
+                    <div class="progress mb-4">
+                        <div class="progress-bar bg-danger" role="progressbar" style="width: 20%" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>*@
+                <div class="form-group row">
+                    <div class="col-sm-6 mb-3 mb-sm-0">
+                        <h6 class="m-0 font-weight-bold text-primary"> Employee Number</h6>
+                        @*<input type="text" class="form-control form-control-user" id="exampleFirstName" placeholder="First Name">*@
+                        @Html.TextBoxFor(model => model.UserId, new { @class = "form-control form-control-user", @placeholder = "First Name", @id = "exampleFirstName", @readOnly = "true" })
+
+                    </div>
+                    <div class="col-sm-6">
+                        <h6 class="m-0 font-weight-bold text-primary">Role</h6>
+                        @*<input type="text" class="form-control form-control-user" id="exampleLastName" placeholder="Last Name">*@
+                        @Html.TextBoxFor(model => model.RoleName, new { @class = "form-control form-control-user", @placeholder = "Last Name", @id = "exampleLastName", @readOnly = "true" })
+
+                    </div>
+                    <div class="col-sm-6">
+                        <h6 class="m-0 font-weight-bold text-primary">Employee Name</h6>
+                        @Html.TextBoxFor(model => model.UserName, new { @class = "form-control form-control-user", @placeholder = "User Name", @id = "exampleUserName", @readOnly = "true" })
+
+                    </div>
+                    <div class="col-sm-6">
+                        <h6 class="m-0 font-weight-bold text-primary">Password</h6>
+                        @Html.TextBoxFor(model => model.Password, new { @class = "form-control form-control-user", @placeholder = "Password", @id = "examplePassword", @required = "true" })
+
+                    </div>
+                    <div class="col-sm-6">
+                        <h6 class="m-0 font-weight-bold text-primary">Confirm Password</h6>
+                        @Html.TextBoxFor(model => model.ConfirmPassword, new { @class = "form-control form-control-user", @placeholder = "ConfirmPassword", @id = "exampleConfirmPassword", @required = "true" })
+
+                    </div>
+                    <div class="col-sm-6">
+                        <h6 class="m-0 font-weight-bold text-primary">Designation</h6>
+                        @Html.TextBoxFor(model => model.Designation, new { @class = "form-control form-control-user", @placeholder = "Designation", @id = "exampleDesignation", @required = "true" })
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+         
+
+    </div>
+
+    <div class="col-lg-6 mb-4">
+
+        <!-- Illustrations -->
+        <div class="col-lg-6 shadow mb-4">
+            <div class="card-header py-3">
+                <h6 class="m-0 font-weight-bold text-primary">Profile Picture</h6>
+            </div>
+            <div class="card-body">
+                <div class="text-center">
+                    @*<img class="img-fluid px-3 px-sm-4 mt-3 mb-4" style="width: 25rem;" src="img/undraw_posting_photo.svg" alt="...">*@
+                </div>
+                @if (Model.ProfilePicture != "")
+                {
+                    <img src="@Model.ProfilePicture" class="img-fluid px-3 px-sm-4 mt-3 mb-4" style="width: 25rem;" alt="User Image">
+                    @Html.HiddenFor(model => model.ProfilePicture)
+                }
+                else
+                {
+                    <img src="../AdminStyle/dist/img/avatar5.png" class="img-fluid px-3 px-sm-4 mt-3 mb-4" style="width: 25rem;" alt="User Image">
+                }
+                <div class="col-xs-12">
+                    <input type="file" name="file" id="file" />
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+    <div class="col-xs-12">
+        <button type="submit" class="btn btn-success btn-block btn-flat">Update</button>
+    </div>
+
+
+</div>
+
+
+}

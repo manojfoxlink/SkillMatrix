@@ -1,0 +1,277 @@
+﻿@model SkillMatrix.Models.OperatorSkillsViewModel
+@{
+    ViewBag.Title = "ModelManPower";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+@{
+    Html.RenderPartial("_ErrorMessage");
+}
+
+<div class="row">
+
+    <div class="card-header py-3">
+        <h6 class="m-0 font-weight-bold text-primary">Model Man Power</h6>
+    </div>
+
+    <div class="card-body" style="display: block;">
+        @using (Html.BeginForm("ModelManPower", "OperatorSkills", FormMethod.Post, new { enctype = "multipart/form-data", role = "form", onsubmit = "showLoader(this);" }))
+        {
+
+            <div class="row">
+
+                <div class="row">
+
+                    @*<div class="col-sm-2">
+         @Html.DropDownList("MySkills", new List<SelectListItem>
+        {
+         new SelectListItem{ Text="Select Building", Value = "1" },
+
+         }, new { @class = "form-control", onchange = "ddlSkillGroupChanged();" })
+
+         </div>*@
+
+                    <div class="col-2">
+                        <div>
+                            Building
+                        </div>
+                        @Html.DropDownListFor(model => model.Buildings[0].BuildingId, new SelectList(Model.Buildings, "BuildingId", "BuildingName", 0), "--Select--", new { @class = "form-control", onchange = "ddlSkillGroupChanged();" })
+
+                    </div>
+
+
+
+                    <div class="col-2">
+                        <div>
+                            Line
+                        </div>
+                        @Html.DropDownListFor(model => model.Lines[0].LineId, new SelectList(Model.Lines, "LineId", "LineName", 0), "--Select--", new { @class = "form-control", onchange = "ddlSkillGroupChanged();" })
+
+                    </div>
+
+
+                    @*<div class="col-sm-2">
+          
+                        @Html.DropDownList("MySkills", new List<SelectListItem>
+                       {
+                   new SelectListItem{ Text="Select ProjectModel", Value = "1" },
+  
+                   }, new { @class = "form-control", onchange = "ddlSkillGroupChanged();" })
+
+                    </div>*@
+
+
+                    <div class="col-2">
+                        <div>
+                            ProjectModel
+                        </div>
+                        @Html.DropDownListFor(model => model.ProjectModels[0].ProjectModelId, new SelectList(Model.ProjectModels, "ProjectModelId", "ProjectModelName", 0), "--Select--", new { @class = "form-control", onchange = "ddlSkillGroupChanged();" })
+
+                    </div>
+
+
+                    <div class="col-lg-6">
+                      
+                            <div class="input-group-append">
+                                @*<input type="text" class="form-control bg-light border-1 small" placeholder="Search for..." aria-label="Search" aria-describedby="basic-addon2" name="EmployeeId">*@
+                                <div class="input-group-append">
+                                    <button class="btn btn-primary" type="submit">
+                                        <i class="fas fa-search fa-sm">Search</i>
+                                    </button>
+                                   
+                                </div>
+                            </div>
+
+                        
+                    </div>
+
+                    @*<div class="col-lg-6">
+
+                        <div class="input-group-append">
+
+                            <button class="btn btn-primary" type="button">
+                                <i class="fas fa-search fa-sm">
+                                    search
+                                </i>
+
+                            </button>
+
+                        </div>
+                    </div>*@
+
+
+                </div>
+
+            </div>
+        }
+
+    <div class="row p-3">
+
+        <div class="table-responsive-sm">
+            <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
+                <thead>
+                    <tr>
+
+                        <th>Sno</th>
+                        <th>SkillGroupName</th>
+                        <th>WorkStageName</th>
+                        <th>HeadCount</th>
+                        <th>Section</th>
+                        <th>ReaderId</th>
+                        <th>SerialNumber</th>
+
+                    </tr>
+             
+                <tbody>
+
+                    @{
+                        int row = 1;
+                        int Total = 0;
+                        decimal ScoreRatio;
+
+                    }
+                    @if (Model != null)
+                    {
+                        foreach (System.Data.DataRow binRow in Model.dtmodel.Rows)
+                        {
+                            <tr role="row">
+
+
+                                @if (row > Convert.ToInt32(@binRow["TotalCount"]))
+                                {
+                                    row = 1;
+                                }
+                                @if (row == 1)
+                                {
+                                    <td rowspan="@Convert.ToInt32(@binRow["TotalCount"])">
+                                        @binRow["SkillGroupId"].ToString()
+                                    </td>
+                                    <td rowspan="@Convert.ToInt32(@binRow["TotalCount"])">
+                                        @binRow["SkillGroupName"].ToString()
+                                    </td>
+                                   
+
+                                }
+                                <td style="display:none;">
+                                    @binRow["MappingId"].ToString()
+                                </td>
+                                <td>
+                                    @binRow["WorkStageName"].ToString()
+
+                                </td>
+                                <td>
+                                    <input type="email" class="form-control" id="" aria-describedby="emailHelp" value="@binRow["HeadCount"]">
+                                </td>
+                                <td>
+                                    @Html.DropDownListFor(model => model.Sections[0].SectionId, new SelectList(Model.Sections, "SectionId", "sectionName", 0), "--Select--", new { @class = "form-control",@value=@binRow["Section"] })
+                                </td>
+                                <td>
+                                    <input type="email" class="form-control" id="" aria-describedby="emailHelp" value="@binRow["ReaderId"]">
+                                </td>
+                                <td>
+                                    <input type="email" class="form-control" id="" aria-describedby="emailHelp" value="@binRow["SerialNumber"]">
+                                </td>
+
+                                @if (row == Convert.ToInt32(@binRow["TotalCount"]))
+                                {
+                                    row = 1;
+                                }
+                                else
+                                {
+                                    row += 1;
+                                }
+                            </tr>
+                        }
+
+                    }
+
+                </tbody>
+            </table>
+        </div>
+
+       
+        <div>
+            <button type="submit" onclick="save();" class=" btn btn-primary">
+                save
+            </button>
+        </div>
+
+
+
+
+    </div>
+
+    </div>
+</div>
+
+<script>
+
+    function save() {
+        var ManpowerLists = [];
+        
+        var i = 0;
+        var J = 0;
+        var k = 0;
+
+        debugger;
+        var table = $("table tbody");
+        var formData = new FormData();
+
+        table.find('tr').each(function (i) {
+            var $tds = $(this).find('td');
+
+            var gvhhn = $tds.eq(5).find('select').val();
+            if (typeof gvhhn == "undefined") {
+                var Id = $tds.eq(0).text().trim();
+                var headcount = $tds.eq(2).find('input').val();
+                var section = $tds.eq(3).find('select').val();
+                var ReaderId = $tds.eq(4).find('Input').val();
+                var SerialNumber = $tds.eq(5).find('Input').val();
+            }
+            else {
+               
+                var Id = $tds.eq(2).text().trim();
+                var headcount = $tds.eq(4).find('input').val();
+                var section = $tds.eq(5).find('select').val();
+                var ReaderId = $tds.eq(6).find('Input').val();
+                var SerialNumber = $tds.eq(7).find('Input').val();
+
+            }
+            if (headcount != "" && section != "" && ReaderId != "" && SerialNumber!="") {
+                ManpowerLists[J] = {
+                    "MappingId": Id, 'HeadCount': headcount, 'Section': section, 'ReaderId': ReaderId, 'SerialNumber': SerialNumber
+                };
+                J++;
+            }
+          
+        });
+
+        var ListObj = new Object();
+
+        ListObj.ManpowerLists = ManpowerLists;
+        ListObj.LineId = $('#Lines_0__LineId').val();
+        ListObj.BuildingId = $('#Buildings_0__BuildingId').val();
+        ListObj.Project = $('#ProjectModels_0__ProjectModelId').val();
+
+        if (ManpowerLists.length > 0) {
+            $.ajax({
+                type: "Post",
+                contentType: "application/json; charset=utf-8",
+                url: "/OperatorSkills/SaveModelManPower",
+                data: JSON.stringify(ListObj),
+                success: function (data) {
+                    alert('Sucessfully Created');
+                    window.location.reload();
+                    window.location.replace("https://localhost:44305/OperatorSkills/ModelManPower");
+                },
+                error: function () {
+                     alert('error');
+                }
+
+            })
+            alert('Sucessfully not Created');
+            window.location.replace("https://localhost:44305/OperatorSkills/ModelManPower");
+            window.location.reload();
+        }
+    }
+
+</script>

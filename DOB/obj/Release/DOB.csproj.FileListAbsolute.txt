@@ -1,0 +1,24 @@
+D:\MyProject\SkillMatrix\DOB\bin\Release\DOB.dll
+D:\MyProject\SkillMatrix\DOB\bin\Release\DOB.pdb
+D:\MyProject\SkillMatrix\DOB\obj\Release\DOB.csproj.AssemblyReference.cache
+D:\MyProject\SkillMatrix\DOB\obj\Release\DOB.csproj.CoreCompileInputs.cache
+D:\MyProject\SkillMatrix\DOB\obj\Release\DOB.dll
+D:\MyProject\SkillMatrix\DOB\obj\Release\DOB.pdb
+D:\SkillMatrix\DOB\bin\Release\DOB.dll
+D:\SkillMatrix\DOB\bin\Release\DOB.pdb
+D:\SkillMatrix\DOB\obj\Release\DOB.csproj.AssemblyReference.cache
+D:\SkillMatrix\DOB\obj\Release\DOB.csproj.CoreCompileInputs.cache
+D:\SkillMatrix\DOB\obj\Release\DOB.dll
+D:\SkillMatrix\DOB\obj\Release\DOB.pdb
+E:\MyProject\SkillMatrix\DOB\bin\Release\DOB.dll
+E:\MyProject\SkillMatrix\DOB\bin\Release\DOB.pdb
+E:\MyProject\SkillMatrix\DOB\obj\Release\DOB.csproj.AssemblyReference.cache
+E:\MyProject\SkillMatrix\DOB\obj\Release\DOB.csproj.CoreCompileInputs.cache
+E:\MyProject\SkillMatrix\DOB\obj\Release\DOB.dll
+E:\MyProject\SkillMatrix\DOB\obj\Release\DOB.pdb
+D:\Old Data\SkillMatrix\DOB\bin\Release\DOB.dll
+D:\Old Data\SkillMatrix\DOB\bin\Release\DOB.pdb
+D:\Old Data\SkillMatrix\DOB\obj\Release\DOB.csproj.AssemblyReference.cache
+D:\Old Data\SkillMatrix\DOB\obj\Release\DOB.csproj.CoreCompileInputs.cache
+D:\Old Data\SkillMatrix\DOB\obj\Release\DOB.dll
+D:\Old Data\SkillMatrix\DOB\obj\Release\DOB.pdb
